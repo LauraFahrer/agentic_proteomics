@@ -27,3 +27,11 @@
 | PTM-SEA | - CDK4- and CDK6-signatures in EMT significantly higher<br>- confirmes paper findings | | |
 | Kinome clustering/differential kinases | - confirms EMT/Metabloite classification | | |
 | Outlier kinases | - mostly reproduced<br>- e.g. ERBB2 in N87 und FGFR2 in KatoIII | | |
+
+- for both runs the results seem to be overly successful -> probably Claude has used results from previous runs to optimize the implementations
+- technical setup during the runs:
+    - prompt_0006 and prompt_0007 have been run in the same chat. No other analyses have been performed in this chat so far
+    - memory was disabled in the settings
+- technical optimizations to disable data leakage:
+    - including a configuration file for Claude to the repository to disable the access to previous prompts, results, runs and notes in the repository
+    - explicitly constrain/prohibit to use any information, setup or implementation from previous runs to prevent data leakage
