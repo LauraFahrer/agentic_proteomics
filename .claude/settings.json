@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./results/**)",
+      "Read(./prompts/archive/**)",
+      "Read(./prompts/planned/**)",
+      "Read(./runs/**)",
+      "Read(./notes/**)"
+    ]
+  }
+}
