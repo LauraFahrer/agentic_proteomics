@@ -1,0 +1,10 @@
+{
+ "quantms_top10_n": 815,
+ "quantms_top10_in_published_matrix": 606,
+ "quantms_top10_median_missing_fraction_before_imputation": 0.40476190476190477,
+ "quantms_top10_n_with_>=30%_missing": 557,
+ "all_quantms_median_missing_fraction": 0.07142857142857142,
+ "overlap_top10_quantms_vs_published_by_accession": 245,
+ "n_inPublished": 5436,
+ "n_complete": 3531
+}
