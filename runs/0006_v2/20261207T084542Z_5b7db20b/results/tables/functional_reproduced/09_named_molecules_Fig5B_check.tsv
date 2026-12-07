@@ -1,0 +1,55 @@
+dataset	gene	paper_up_in	found	n_features	feature	logFC_EMT_vs_Met	adj_P	direction_agrees	meets_paper_threshold
+WP_published	AAMP	EMT	True	1.0	Q13685	0.7	0.0831174225801376	True	False
+WP_published	CCN1	EMT	True	1.0	O00622	0.47	0.426946763990955	True	False
+WP_published	LGALS1	EMT	True	1.0	P09382	1.19	0.334095585541263	True	False
+WP_published	TGFBI	EMT	True	1.0	Q15582	0.85	0.0863640336520338	True	False
+WP_published	STK3	EMT	True	1.0	Q13188;Q13188-2	0.68	0.102971629504371	True	False
+WP_published	STK4	EMT	True	1.0	Q13043	0.36	0.658594555495872	True	False
+WP_published	PHLDB2	EMT	True	1.0	Q86SQ0	0.47	0.399046923792728	True	False
+WP_published	GLUL	Metabolism	True	1.0	P15104	-0.87	0.198692166896274	True	False
+WP_published	ALAD	Metabolism	True	1.0	P13716	-0.6	0.273018294206019	True	False
+WP_published	ACAA1	Metabolism	True	1.0	P09110	-1.12	0.0612658598566343	True	False
+WP_published	ACAA2	Metabolism	True	1.0	P42765	-0.67	0.575664176804177	True	False
+WP_published	GCLC	Metabolism	True	1.0	P48506	-0.21	0.822355780234735	True	False
+WP_published	AK3	Metabolism	True	1.0	Q9UIJ7	-1.94	1.99618222764171e-06	True	True
+WP_published	ALDH3A1	Metabolism	True	1.0	P30838	-3.8	0.0025319996062874	True	True
+WP_published	ACSL5	Metabolism	True	1.0	Q9ULC5;Q9ULC5-3	-1.17	0.022896294725261	True	True
+WP_published	AKR1A1	Metabolism	True	1.0	P14550	-1.04	0.0797670392720399	True	False
+WP_quantms	AAMP	EMT	True	1.0	Q13685	0.55	0.0628249162845673	True	False
+WP_quantms	CCN1	EMT	True	1.0	O00622	2.02	0.0171552887063252	True	True
+WP_quantms	LGALS1	EMT	True	1.0	P09382	1.22	0.266203420031525	True	False
+WP_quantms	TGFBI	EMT	True	1.0	Q15582	1.53	0.113447925293778	True	False
+WP_quantms	STK3	EMT	True	1.0	Q13188	1.23	0.0251309864306922	True	True
+WP_quantms	STK4	EMT	True	1.0	Q13043	0.53	0.0656401711335222	True	False
+WP_quantms	PHLDB2	EMT	True	1.0	Q86SQ0	1.04	0.308809470123576	True	False
+WP_quantms	GLUL	Metabolism	True	1.0	P15104	-0.73	0.415882988586748	True	False
+WP_quantms	ALAD	Metabolism	True	1.0	P13716	-0.32	0.55341880263688	True	False
+WP_quantms	ACAA1	Metabolism	True	1.0	P09110	-1.26	0.0068080048052399	True	True
+WP_quantms	ACAA2	Metabolism	True	1.0	P42765	0.28	0.894632875549745	False	False
+WP_quantms	GCLC	Metabolism	True	1.0	P48506	-0.37	0.596579016547794	True	False
+WP_quantms	AK3	Metabolism	True	1.0	Q9UIJ7	-1.4	1.88468996751868e-08	True	True
+WP_quantms	ALDH3A1	Metabolism	True	1.0	P30838	-6.37	0.0001050343991406	True	True
+WP_quantms	ACSL5	Metabolism	True	1.0	Q9ULC5	-3.56	6.12101923334393e-05	True	True
+WP_quantms	AKR1A1	Metabolism	True	1.0	P14550	-0.47	0.230899011001587	True	False
+PP_published	TGFB1I1	EMT	True	3.0	S141	2.85	0.0579803575446531	True	False
+PP_published	CTNNB1	EMT	True	2.0	S191	3.9	8.76746049313072e-08	True	True
+PP_published	YAP1	EMT	True	12.0	S138	6.4	5.61066676835258e-05	True	True
+PP_published	ABL2	EMT	True	3.0	S620	3.64	0.0003232425775456	True	True
+PP_published	APC	EMT	True	7.0	S1042	-1.58	0.250746017595444	False	False
+PP_published	PHLDB2	EMT	True	11.0	T550	2.34	0.124690232497562	True	False
+PP_published	G6PD	Metabolism	False						
+PP_published	GSTA2	Metabolism	False						
+PP_published	ALDH3A1	Metabolism	False						
+PP_published	ACSL5	Metabolism	False						
+PP_published	AKR1A1	Metabolism	False						
+YP_published	TGFB1I1	EMT	True	1.0	Y43	3.73	0.0552322582682823	True	False
+YP_published	CTNNB1	EMT	True	5.0	Y654	-0.51	0.61679249252101	False	False
+YP_published	YAP1	EMT	True	2.0	Y353	-1.19	0.491417775377747	False	False
+YP_published	ABL2	EMT	True	7.0	Y216	2.0	0.21682065046209	True	False
+YP_published	APC	EMT	True	3.0	Y2544	-2.35	0.0618430782179309	False	False
+YP_published	PHLDB2	EMT	True	6.0	Y567	0.81	0.663312887186628	True	False
+YP_published	G6PD	Metabolism	True	6.0	Y401	-3.07	0.299806120044029	True	False
+YP_published	GSTA2	Metabolism	False						
+YP_published	ALDH3A1	Metabolism	True	3.0	Y186	-1.21	0.453080168305914	True	False
+YP_published	ACSL5	Metabolism	True	1.0	Y96	-1.64	0.156715841014728	True	False
+YP_published	AKR1A1	Metabolism	True	1.0	Y325	-0.53	0.60629159909958	True	False

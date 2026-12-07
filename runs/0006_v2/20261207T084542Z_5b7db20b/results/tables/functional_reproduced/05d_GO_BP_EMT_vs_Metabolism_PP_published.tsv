@@ -1,0 +1,201 @@
+id	term	set_size	overlap	n_query	p	padj	direction
+GO:0030182	neuron differentiation	259	33	188	0.000337946385283141	0.251320991055257	up_in_EMT
+GO:0048699	generation of neurons	270	34	188	0.000340312784096489	0.251320991055257	up_in_EMT
+GO:0022008	neurogenesis	318	37	188	0.000885185876304656	0.328090983638924	up_in_EMT
+GO:0097435	supramolecular fiber organization	197	26	188	0.000909905936515097	0.328090983638924	up_in_EMT
+GO:0007399	nervous system development	442	47	188	0.0012504393370449	0.328090983638924	up_in_EMT
+GO:0031175	neuron projection development	202	26	188	0.00133280020435582	0.328090983638924	up_in_EMT
+GO:1902414	protein localization to cell junction	28	7	188	0.00247948906463002	0.406442099265387	up_in_EMT
+GO:0045669	positive regulation of osteoblast differentiation	10	4	188	0.00350711962180631	0.406442099265387	up_in_EMT
+GO:0061564	axon development	91	14	188	0.00369295120289037	0.406442099265387	up_in_EMT
+GO:0030036	actin cytoskeleton organization	206	25	188	0.0037876001321057	0.406442099265387	up_in_EMT
+GO:0048666	neuron development	218	26	188	0.00401366265792084	0.406442099265387	up_in_EMT
+GO:0007010	cytoskeleton organization	418	43	188	0.00410337784860924	0.406442099265387	up_in_EMT
+GO:0048667	cell morphogenesis involved in neuron differentiation	112	16	188	0.00419700392839899	0.406442099265387	up_in_EMT
+GO:0007019	microtubule depolymerization	17	5	188	0.00494977459794071	0.406442099265387	up_in_EMT
+GO:0045667	regulation of osteoblast differentiation	17	5	188	0.00494977459794071	0.406442099265387	up_in_EMT
+GO:0030509	BMP signaling pathway	24	6	188	0.00506620596114249	0.406442099265387	up_in_EMT
+GO:0090263	positive regulation of canonical Wnt signaling pathway	24	6	188	0.00506620596114249	0.406442099265387	up_in_EMT
+GO:0033043	regulation of organelle organization	316	34	188	0.00557194364845608	0.406442099265387	up_in_EMT
+GO:0120036	plasma membrane bounded cell projection organization	282	31	188	0.00596401217872582	0.406442099265387	up_in_EMT
+GO:0060538	skeletal muscle organ development	25	6	188	0.00628541043188174	0.406442099265387	up_in_EMT
+GO:0044087	regulation of cellular component biogenesis	237	27	188	0.00639670501649688	0.406442099265387	up_in_EMT
+GO:0031109	microtubule polymerization or depolymerization	41	8	188	0.00642435468228353	0.406442099265387	up_in_EMT
+GO:0007015	actin filament organization	128	17	188	0.00682684948712314	0.406442099265387	up_in_EMT
+GO:0032989	cellular component morphogenesis	172	21	188	0.00737969548359109	0.406442099265387	up_in_EMT
+GO:0051145	smooth muscle cell differentiation	12	4	188	0.00739562242899771	0.406442099265387	up_in_EMT
+GO:0051261	protein depolymerization	42	8	188	0.0074711689299794	0.406442099265387	up_in_EMT
+GO:0071772	response to BMP	26	6	188	0.00770506349318269	0.406442099265387	up_in_EMT
+GO:0071773	cellular response to BMP stimulus	26	6	188	0.00770506349318269	0.406442099265387	up_in_EMT
+GO:0051493	regulation of cytoskeleton organization	152	19	188	0.00834928225889873	0.425237582634256	up_in_EMT
+GO:0060828	regulation of canonical Wnt signaling pathway	62	10	188	0.00975956752168405	0.439387232911505	up_in_EMT
+GO:0030030	cell projection organization	292	31	188	0.00993654234577592	0.439387232911505	up_in_EMT
+GO:0034250	positive regulation of amide metabolic process	53	9	188	0.0100357155597781	0.439387232911505	up_in_EMT
+GO:1902903	regulation of supramolecular fiber organization	112	15	188	0.0100688246437753	0.439387232911505	up_in_EMT
+GO:0016239	positive regulation of macroautophagy	20	5	188	0.0104394734208775	0.439387232911505	up_in_EMT
+GO:0007409	axonogenesis	82	12	188	0.0105078473950911	0.439387232911505	up_in_EMT
+GO:0110020	regulation of actomyosin structure organization	36	7	188	0.0108402810355911	0.439387232911505	up_in_EMT
+GO:0070507	regulation of microtubule cytoskeleton organization	54	9	188	0.0113330635222541	0.439387232911505	up_in_EMT
+GO:0048812	neuron projection morphogenesis	136	17	188	0.012403367588188	0.439387232911505	up_in_EMT
+GO:0032984	protein-containing complex disassembly	74	11	188	0.012573282209202	0.439387232911505	up_in_EMT
+GO:0000902	cell morphogenesis	238	26	188	0.0127467105015201	0.439387232911505	up_in_EMT
+GO:0031113	regulation of microtubule polymerization	21	5	188	0.0129400404441829	0.439387232911505	up_in_EMT
+GO:0051606	detection of stimulus	21	5	188	0.0129400404441829	0.439387232911505	up_in_EMT
+GO:0030029	actin filament-based process	227	25	188	0.0131884806169722	0.439387232911505	up_in_EMT
+GO:0046785	microtubule polymerization	29	6	188	0.0133363929769535	0.439387232911505	up_in_EMT
+GO:0008589	regulation of smoothened signaling pathway	14	4	188	0.0133868825193079	0.439387232911505	up_in_EMT
+GO:0043254	regulation of protein-containing complex assembly	106	14	188	0.0143444162161372	0.457330044260164	up_in_EMT
+GO:0033002	muscle cell proliferation	38	7	188	0.0145528179283871	0.457330044260164	up_in_EMT
+GO:0051258	protein polymerization	76	11	188	0.015235138142255	0.4672231424341	up_in_EMT
+GO:0001959	regulation of cytokine-mediated signaling pathway	22	5	188	0.0158166263518653	0.4672231424341	up_in_EMT
+GO:0007519	skeletal muscle tissue development	22	5	188	0.0158166263518653	0.4672231424341	up_in_EMT
+GO:0045727	positive regulation of translation	48	8	188	0.0166482344702182	0.482145927696319	up_in_EMT
+GO:0022411	cellular component disassembly	119	15	188	0.0171544375630778	0.487252005397422	up_in_EMT
+GO:0030177	positive regulation of Wnt signaling pathway	31	6	188	0.0183948337462062	0.512625838549935	up_in_EMT
+GO:0000045	autophagosome assembly	23	5	188	0.0190906661310463	0.512803364121653	up_in_EMT
+GO:0043244	regulation of protein-containing complex disassembly	40	7	188	0.0190955890498923	0.512803364121653	up_in_EMT
+GO:0007517	muscle organ development	59	9	188	0.0197781786647694	0.521649462283292	up_in_EMT
+GO:0120039	plasma membrane bounded cell projection morphogenesis	144	17	188	0.0210934246379242	0.546578740179193	up_in_EMT
+GO:0008089	anterograde axonal transport	16	4	188	0.0217990336020374	0.550581609062061	up_in_EMT
+GO:0031347	regulation of defense response	101	13	188	0.0219934427452008	0.550581609062061	up_in_EMT
+GO:0048858	cell projection morphogenesis	145	17	188	0.0224455505386895	0.551606559094296	up_in_EMT
+GO:0072091	regulation of stem cell proliferation	24	5	188	0.0227813135441788	0.551606559094296	up_in_EMT
+GO:0031110	regulation of microtubule polymerization or depolymerization	33	6	188	0.0246320882588803	0.571054779671967	up_in_EMT
+GO:0051492	regulation of stress fiber assembly	33	6	188	0.0246320882588803	0.571054779671967	up_in_EMT
+GO:0060070	canonical Wnt signaling pathway	72	10	188	0.0264408129284537	0.571054779671967	up_in_EMT
+GO:0001708	cell fate specification	25	5	188	0.0269052893222531	0.571054779671967	up_in_EMT
+GO:0060759	regulation of response to cytokine stimulus	25	5	188	0.0269052893222531	0.571054779671967	up_in_EMT
+GO:0034332	adherens junction organization	17	4	188	0.0269834209879133	0.571054779671967	up_in_EMT
+GO:0009880	embryonic pattern specification	10	3	188	0.0281456569825167	0.571054779671967	up_in_EMT
+GO:0014014	negative regulation of gliogenesis	10	3	188	0.0281456569825167	0.571054779671967	up_in_EMT
+GO:0044331	cell-cell adhesion mediated by cadherin	10	3	188	0.0281456569825167	0.571054779671967	up_in_EMT
+GO:0061005	cell differentiation involved in kidney development	10	3	188	0.0281456569825167	0.571054779671967	up_in_EMT
+GO:2000780	negative regulation of double-strand break repair	10	3	188	0.0281456569825167	0.571054779671967	up_in_EMT
+GO:0032231	regulation of actin filament bundle assembly	34	6	188	0.0282241021774229	0.571054779671967	up_in_EMT
+GO:0032990	cell part morphogenesis	150	17	188	0.0302225467942908	0.589927290167633	up_in_EMT
+GO:1905037	autophagosome organization	26	5	188	0.0314767716625079	0.589927290167633	up_in_EMT
+GO:0016055	Wnt signaling pathway	106	13	188	0.0314872116951464	0.589927290167633	up_in_EMT
+GO:0198738	cell-cell signaling by wnt	106	13	188	0.0314872116951464	0.589927290167633	up_in_EMT
+GO:0048585	negative regulation of response to stimulus	294	29	188	0.0319789007809089	0.589927290167633	up_in_EMT
+GO:0007224	smoothened signaling pathway	18	4	188	0.0328442623060906	0.589927290167633	up_in_EMT
+GO:0032526	response to retinoic acid	18	4	188	0.0328442623060906	0.589927290167633	up_in_EMT
+GO:0031032	actomyosin structure organization	65	9	188	0.0350346064221097	0.589927290167633	up_in_EMT
+GO:0043488	regulation of mRNA stability	55	8	188	0.0353492506464191	0.589927290167633	up_in_EMT
+GO:0051017	actin filament bundle assembly	55	8	188	0.0353492506464191	0.589927290167633	up_in_EMT
+GO:0061572	actin filament bundle organization	55	8	188	0.0353492506464191	0.589927290167633	up_in_EMT
+GO:0048659	smooth muscle cell proliferation	27	5	188	0.0365073261165154	0.589927290167633	up_in_EMT
+GO:0048660	regulation of smooth muscle cell proliferation	27	5	188	0.0365073261165154	0.589927290167633	up_in_EMT
+GO:0010464	regulation of mesenchymal cell proliferation	11	3	188	0.0367456402812608	0.589927290167633	up_in_EMT
+GO:0050879	multicellular organismal movement	11	3	188	0.0367456402812608	0.589927290167633	up_in_EMT
+GO:0050881	musculoskeletal movement	11	3	188	0.0367456402812608	0.589927290167633	up_in_EMT
+GO:0060338	regulation of type I interferon-mediated signaling pathway	11	3	188	0.0367456402812608	0.589927290167633	up_in_EMT
+GO:0060428	lung epithelium development	11	3	188	0.0367456402812608	0.589927290167633	up_in_EMT
+GO:2000785	regulation of autophagosome assembly	11	3	188	0.0367456402812608	0.589927290167633	up_in_EMT
+GO:0008154	actin polymerization or depolymerization	56	8	188	0.0388574463655414	0.617123099805426	up_in_EMT
+GO:0030111	regulation of Wnt signaling pathway	77	10	188	0.0399343484841744	0.619887051568257	up_in_EMT
+GO:0006952	defense response	192	20	188	0.0434722810784935	0.619887051568257	up_in_EMT
+GO:0045088	regulation of innate immune response	68	9	188	0.0451011063607727	0.619887051568257	up_in_EMT
+GO:0007017	microtubule-based process	217	22	188	0.0454832203069767	0.619887051568257	up_in_EMT
+GO:0060537	muscle tissue development	79	10	188	0.0464661449826315	0.619887051568257	up_in_EMT
+GO:0000271	polysaccharide biosynthetic process	12	3	188	0.0465289795653485	0.619887051568257	up_in_EMT
+GO:0005978	glycogen biosynthetic process	12	3	188	0.0465289795653485	0.619887051568257	up_in_EMT
+GO:0030036	actin cytoskeleton organization	206	34	225	5.44506931072655e-05	0.0290564982889944	up_in_Metabolism
+GO:0030835	negative regulation of actin filament depolymerization	14	7	225	5.48003890477925e-05	0.0290564982889944	up_in_Metabolism
+GO:0030029	actin filament-based process	227	36	225	7.7313807816518e-05	0.0290564982889944	up_in_Metabolism
+GO:0008064	regulation of actin polymerization or depolymerization	42	12	225	0.000103283323423435	0.0290564982889944	up_in_Metabolism
+GO:0030832	regulation of actin filament length	42	12	225	0.000103283323423435	0.0290564982889944	up_in_Metabolism
+GO:0030041	actin filament polymerization	43	12	225	0.000132786199375046	0.0290564982889944	up_in_Metabolism
+GO:0008154	actin polymerization or depolymerization	56	14	225	0.000135778029387824	0.0290564982889944	up_in_Metabolism
+GO:0008360	regulation of cell shape	44	12	225	0.000169232099436432	0.0316887106194718	up_in_Metabolism
+GO:0030834	regulation of actin filament depolymerization	17	7	225	0.000249187892517221	0.0410087608361748	up_in_Metabolism
+GO:0007015	actin filament organization	128	23	225	0.000273756747905039	0.0410087608361748	up_in_Metabolism
+GO:0051693	actin filament capping	13	6	225	0.000338062715437809	0.0460379952478034	up_in_Metabolism
+GO:0007010	cytoskeleton organization	418	54	225	0.000372373164950914	0.0464845834247057	up_in_Metabolism
+GO:0030833	regulation of actin filament polymerization	37	10	225	0.000647315113247194	0.0745906184341767	up_in_Metabolism
+GO:0022604	regulation of cell morphogenesis	81	16	225	0.000835477504084587	0.0893960929370508	up_in_Metabolism
+GO:0000902	cell morphogenesis	238	34	225	0.000961604895868404	0.0960322756007246	up_in_Metabolism
+GO:0030042	actin filament depolymerization	21	7	225	0.00111226667794107	0.104135967722233	up_in_Metabolism
+GO:0006897	endocytosis	117	20	225	0.00133905897924448	0.117994726524013	up_in_Metabolism
+GO:0110053	regulation of actin filament organization	78	15	225	0.00161674057842828	0.134548743693643	up_in_Metabolism
+GO:1901264	carbohydrate derivative transport	12	5	225	0.00192472791430776	0.151749600822791	up_in_Metabolism
+GO:0120032	regulation of plasma membrane bounded cell projection assembly	50	11	225	0.00223261578585637	0.167222922360642	up_in_Metabolism
+GO:0120034	positive regulation of plasma membrane bounded cell projection assembly	30	8	225	0.00249125512064195	0.177709531939126	up_in_Metabolism
+GO:0060491	regulation of cell projection assembly	52	11	225	0.00310669073800708	0.211537396615209	up_in_Metabolism
+GO:1901880	negative regulation of protein depolymerization	25	7	225	0.00343747372892417	0.218802938541759	up_in_Metabolism
+GO:0051258	protein polymerization	76	14	225	0.00350552104472778	0.218802938541759	up_in_Metabolism
+GO:0032271	regulation of protein polymerization	61	12	225	0.00386278225912861	0.222708618493483	up_in_Metabolism
+GO:1901879	regulation of protein depolymerization	32	8	225	0.00386543663606846	0.222708618493483	up_in_Metabolism
+GO:0043242	negative regulation of protein-containing complex disassembly	26	7	225	0.00437497027454668	0.242729832269294	up_in_Metabolism
+GO:0120031	plasma membrane bounded cell projection assembly	95	16	225	0.00471254952965207	0.245630199075779	up_in_Metabolism
+GO:0043244	regulation of protein-containing complex disassembly	40	9	225	0.00475519076982482	0.245630199075779	up_in_Metabolism
+GO:0030031	cell projection assembly	97	16	225	0.00581471399406502	0.273640644240146	up_in_Metabolism
+GO:0031529	ruffle organization	15	5	225	0.00591922775012494	0.273640644240146	up_in_Metabolism
+GO:0097435	supramolecular fiber organization	197	27	225	0.00597653634736129	0.273640644240146	up_in_Metabolism
+GO:0030837	negative regulation of actin filament polymerization	21	6	225	0.0060281316821928	0.273640644240146	up_in_Metabolism
+GO:0051261	protein depolymerization	42	9	225	0.00668879382430099	0.283540339041984	up_in_Metabolism
+GO:0032956	regulation of actin cytoskeleton organization	90	15	225	0.00680003045373184	0.283540339041984	up_in_Metabolism
+GO:0001508	action potential	28	7	225	0.00681405354172993	0.283540339041984	up_in_Metabolism
+GO:0030030	cell projection organization	292	36	225	0.00909848490054774	0.362256278327993	up_in_Metabolism
+GO:0032970	regulation of actin filament-based process	102	16	225	0.00950387172170879	0.362256278327993	up_in_Metabolism
+GO:0032609	type II interferon production	11	4	225	0.00991489146291569	0.362256278327993	up_in_Metabolism
+GO:0032649	regulation of type II interferon production	11	4	225	0.00991489146291569	0.362256278327993	up_in_Metabolism
+GO:0086005	ventricular cardiac muscle cell action potential	11	4	225	0.00991489146291569	0.362256278327993	up_in_Metabolism
+GO:0032535	regulation of cellular component size	86	14	225	0.0108506316636589	0.387005862670499	up_in_Metabolism
+GO:0098657	import into cell	150	21	225	0.0118016891358088	0.411137914545153	up_in_Metabolism
+GO:0120035	regulation of plasma membrane bounded cell projection organization	142	20	225	0.0130222610938077	0.443348798148271	up_in_Metabolism
+GO:0097178	ruffle assembly	12	4	225	0.0139099732372196	0.452640467011763	up_in_Metabolism
+GO:0051017	actin filament bundle assembly	55	10	225	0.014201670193293	0.452640467011763	up_in_Metabolism
+GO:0061572	actin filament bundle organization	55	10	225	0.014201670193293	0.452640467011763	up_in_Metabolism
+GO:0022603	regulation of anatomical structure morphogenesis	201	26	225	0.0145977676269098	0.455571998023142	up_in_Metabolism
+GO:0120036	plasma membrane bounded cell projection organization	282	34	225	0.0156053403698015	0.477077548448218	up_in_Metabolism
+GO:0016192	vesicle-mediated transport	263	32	225	0.0166648764355163	0.499279698008068	up_in_Metabolism
+GO:0051056	regulation of small GTPase mediated signal transduction	100	15	225	0.0176219664596363	0.517602073657551	up_in_Metabolism
+GO:0032984	protein-containing complex disassembly	74	12	225	0.0183318535322503	0.521415201624105	up_in_Metabolism
+GO:0031344	regulation of cell projection organization	147	20	225	0.0186582391033726	0.521415201624105	up_in_Metabolism
+GO:0030838	positive regulation of actin filament polymerization	13	4	225	0.0187960086032722	0.521415201624105	up_in_Metabolism
+GO:0050867	positive regulation of cell activation	66	11	225	0.0194038009486237	0.528488978564334	up_in_Metabolism
+GO:0032272	negative regulation of protein polymerization	27	6	225	0.0215065227336432	0.565206509736799	up_in_Metabolism
+GO:0032273	positive regulation of protein polymerization	27	6	225	0.0215065227336432	0.565206509736799	up_in_Metabolism
+GO:0044089	positive regulation of cellular component biogenesis	122	17	225	0.0235362558848416	0.607884677853324	up_in_Metabolism
+GO:0034113	heterotypic cell-cell adhesion	14	4	225	0.0246221025339469	0.614731826597541	up_in_Metabolism
+GO:0140029	exocytic process	14	4	225	0.0246221025339469	0.614731826597541	up_in_Metabolism
+GO:0051251	positive regulation of lymphocyte activation	60	10	225	0.0253009001508146	0.620131950068705	up_in_Metabolism
+GO:0006909	phagocytosis	21	5	225	0.0264987990777387	0.620131950068705	up_in_Metabolism
+GO:0046847	filopodium assembly	21	5	225	0.0264987990777387	0.620131950068705	up_in_Metabolism
+GO:1990830	cellular response to leukemia inhibitory factor	21	5	225	0.0264987990777387	0.620131950068705	up_in_Metabolism
+GO:0090066	regulation of anatomical structure size	96	14	225	0.0269082621858917	0.620131950068705	up_in_Metabolism
+GO:0007264	small GTPase mediated signal transduction	144	19	225	0.0289495731520213	0.657067584571635	up_in_Metabolism
+GO:0043087	regulation of GTPase activity	88	13	225	0.0294586015490341	0.658641568961986	up_in_Metabolism
+GO:0045638	negative regulation of myeloid cell differentiation	15	4	225	0.0314231479098822	0.672455365271478	up_in_Metabolism
+GO:0051647	nucleus localization	15	4	225	0.0314231479098822	0.672455365271478	up_in_Metabolism
+GO:0086002	cardiac muscle cell action potential involved in contraction	15	4	225	0.0314231479098822	0.672455365271478	up_in_Metabolism
+GO:1990823	response to leukemia inhibitory factor	22	5	225	0.0320219981076503	0.675619058665635	up_in_Metabolism
+GO:0034330	cell junction organization	166	21	225	0.0337756833756743	0.702721856899446	up_in_Metabolism
+GO:0002696	positive regulation of leukocyte activation	63	10	225	0.0343913205086083	0.705728741395825	up_in_Metabolism
+GO:0052548	regulation of endopeptidase activity	38	7	225	0.0354504303648755	0.70806326248778	up_in_Metabolism
+GO:0090630	activation of GTPase activity	38	7	225	0.0354504303648755	0.70806326248778	up_in_Metabolism
+GO:0051130	positive regulation of cellular component organization	248	29	225	0.036175263964675	0.713033492356357	up_in_Metabolism
+GO:0042391	regulation of membrane potential	55	9	225	0.0367571345522914	0.715093344926396	up_in_Metabolism
+GO:0051336	regulation of hydrolase activity	158	20	225	0.0376346123662218	0.722245405672209	up_in_Metabolism
+GO:1903039	positive regulation of leukocyte cell-cell adhesion	47	8	225	0.0388195549828253	0.722245405672209	up_in_Metabolism
+GO:0042058	regulation of epidermal growth factor receptor signaling pathway	16	4	225	0.0392202609322367	0.722245405672209	up_in_Metabolism
+GO:0045807	positive regulation of endocytosis	16	4	225	0.0392202609322367	0.722245405672209	up_in_Metabolism
+GO:0032990	cell part morphogenesis	150	19	225	0.041937780331769	0.722245405672209	up_in_Metabolism
+GO:1902903	regulation of supramolecular fiber organization	112	15	225	0.0441440687114816	0.722245405672209	up_in_Metabolism
+GO:0045785	positive regulation of cell adhesion	84	12	225	0.0447991798650263	0.722245405672209	up_in_Metabolism
+GO:0060627	regulation of vesicle-mediated transport	84	12	225	0.0447991798650263	0.722245405672209	up_in_Metabolism
+GO:0035633	maintenance of blood-brain barrier	10	3	225	0.0448857628828672	0.722245405672209	up_in_Metabolism
+GO:0043114	regulation of vascular permeability	10	3	225	0.0448857628828672	0.722245405672209	up_in_Metabolism
+GO:0045428	regulation of nitric oxide biosynthetic process	10	3	225	0.0448857628828672	0.722245405672209	up_in_Metabolism
+GO:0045646	regulation of erythrocyte differentiation	10	3	225	0.0448857628828672	0.722245405672209	up_in_Metabolism
+GO:0080164	regulation of nitric oxide metabolic process	10	3	225	0.0448857628828672	0.722245405672209	up_in_Metabolism
+GO:0051592	response to calcium ion	24	5	225	0.0450906297147613	0.722245405672209	up_in_Metabolism
+GO:0052547	regulation of peptidase activity	40	7	225	0.0454334831671328	0.722245405672209	up_in_Metabolism
+GO:0051493	regulation of cytoskeleton organization	152	19	225	0.0470917686791348	0.722245405672209	up_in_Metabolism
+GO:0032989	cellular component morphogenesis	172	21	225	0.047239763965652	0.722245405672209	up_in_Metabolism
+GO:0050793	regulation of developmental process	490	51	225	0.0474892230560859	0.722245405672209	up_in_Metabolism
+GO:0007229	integrin-mediated signaling pathway	17	4	225	0.0480215016014665	0.722245405672209	up_in_Metabolism
+GO:0034332	adherens junction organization	17	4	225	0.0480215016014665	0.722245405672209	up_in_Metabolism
+GO:0036503	ERAD pathway	17	4	225	0.0480215016014665	0.722245405672209	up_in_Metabolism
+GO:0043266	regulation of potassium ion transport	17	4	225	0.0480215016014665	0.722245405672209	up_in_Metabolism
+GO:1902904	negative regulation of supramolecular fiber organization	49	8	225	0.0482139790168364	0.722245405672209	up_in_Metabolism
