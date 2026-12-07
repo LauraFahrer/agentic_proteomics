@@ -1,0 +1,18 @@
+{
+ "PP_sites_with_protein_for_normalisation": 5823,
+ "PP_kinases_with_>=3_substrates_raw": 75,
+ "YP_tyrosine_kinases_scored_INKA_like": 28,
+ "WP_kinases_mapped": 144,
+ "PP_kinases_mapped": 121,
+ "YP_kinases_mapped": 132,
+ "outlier_kinases_total_unique": 191,
+ "CDK4_YCCEL1_vs_MKN28": {
+  "log2FC": 1.1630757450466334,
+  "p_student": 0.00010104900905208513
+ },
+ "CDK6_YCCEL1_vs_MKN28": {
+  "log2FC": 1.631165334351934,
+  "p_student": 0.021432975517692316
+ },
+ "WP_kinase_proteins_for_kinomic_NMF": 146
+}

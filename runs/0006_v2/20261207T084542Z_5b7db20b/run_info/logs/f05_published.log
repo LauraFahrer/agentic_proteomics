@@ -1,0 +1,52 @@
+Allowing multi-threading with up to 4 threads.
+'select()' returned 1:many mapping between keys and columns
+'select()' returned 1:many mapping between keys and columns
+topTableF is obsolete and will be removed in a future version of limma. Please considering using topTable instead.
+WP_published : ANOVA significant (BH<0.05) = 2223 of 5677 
+topTableF is obsolete and will be removed in a future version of limma. Please considering using topTable instead.
+WP_quantms : ANOVA significant (BH<0.05) = 3075 of 8152 
+topTableF is obsolete and will be removed in a future version of limma. Please considering using topTable instead.
+PP_published : ANOVA significant (BH<0.05) = 858 of 8452 
+topTableF is obsolete and will be removed in a future version of limma. Please considering using topTable instead.
+YP_published : ANOVA significant (BH<0.05) = 848 of 4780 
+   Power SFT.R.sq  slope truncated.R.sq  mean.k. median.k.  max.k.
+1      1   0.0264  0.848          0.985 1.06e+03  1.06e+03 1560.00
+2      2   0.0844 -0.816          0.996 3.07e+02  3.01e+02  623.00
+3      3   0.3700 -1.460          0.995 1.12e+02  1.06e+02  299.00
+4      4   0.5990 -1.840          0.997 4.71e+01  4.28e+01  161.00
+5      5   0.7220 -2.000          0.990 2.22e+01  1.91e+01   94.50
+6      6   0.7800 -2.130          0.979 1.14e+01  9.15e+00   59.10
+7      7   0.8460 -2.110          0.997 6.25e+00  4.69e+00   38.90
+8      8   0.8910 -2.080          0.985 3.64e+00  2.52e+00   27.00
+9      9   0.9150 -2.270          0.991 2.23e+00  1.41e+00   22.10
+10    10   0.9220 -2.330          0.976 1.42e+00  8.22e-01   18.60
+11    12   0.9510 -2.240          0.968 6.47e-01  3.00e-01   14.00
+12    14   0.9660 -2.070          0.969 3.33e-01  1.21e-01   11.10
+13    16   0.9660 -1.920          0.963 1.90e-01  5.17e-02    9.08
+14    18   0.9620 -1.800          0.956 1.17e-01  2.30e-02    7.61
+15    20   0.9690 -1.710          0.964 7.76e-02  1.06e-02    6.49
+[1] "WP_published"
+WP_published WGCNA power 8 modules (excl. grey): 22 
+   Power SFT.R.sq  slope truncated.R.sq  mean.k. median.k.  max.k.
+1      1   0.0111  0.414          0.886 1600.000  1.61e+03 2440.00
+2      2   0.1630 -1.000          0.903  490.000  4.82e+02 1060.00
+3      3   0.4010 -1.480          0.931  189.000  1.80e+02  539.00
+4      4   0.5370 -1.710          0.953   84.600  7.64e+01  304.00
+5      5   0.6450 -1.800          0.975   42.000  3.58e+01  183.00
+6      6   0.7150 -1.880          0.977   22.600  1.81e+01  115.00
+7      7   0.7740 -1.970          0.979   13.000  9.67e+00   77.00
+8      8   0.8400 -1.960          0.993    7.810  5.45e+00   53.60
+9      9   0.8640 -2.050          0.994    4.910  3.18e+00   39.70
+10    10   0.8780 -2.200          0.995    3.200  1.92e+00   31.90
+11    12   0.8980 -2.350          0.984    1.480  7.63e-01   21.90
+12    14   0.9290 -2.320          0.984    0.758  3.30e-01   16.10
+13    16   0.9250 -2.290          0.956    0.418  1.53e-01   12.40
+14    18   0.9470 -2.180          0.967    0.246  7.46e-02    9.83
+15    20   0.4690 -2.780          0.430    0.152  3.80e-02    7.99
+[1] "WP_quantms"
+WP_quantms WGCNA power 9 modules (excl. grey): 29 
+       dataset    n up_EMT up_Metabolism
+1 WP_published 5677    144           269
+2   WP_quantms 8152    320           524
+3 PP_published 8452    311           448
+4 YP_published 4780     15           178

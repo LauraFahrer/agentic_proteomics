@@ -1,0 +1,201 @@
+id	term	set_size	overlap	n_query	p	padj	direction
+GO:0035239	tube morphogenesis	382	46	433	1.16650831004422e-07	0.000188200193614867	up_in_EMT
+GO:0035295	tube development	488	54	433	1.50620403053115e-07	0.000188200193614867	up_in_EMT
+GO:0040012	regulation of locomotion	490	52	433	9.73466549688442e-07	0.000810897635890473	up_in_EMT
+GO:0031175	neuron projection development	457	49	433	1.52829557745023e-06	0.000954802662012031	up_in_EMT
+GO:0048667	cell morphogenesis involved in neuron differentiation	260	33	433	2.48661504219775e-06	0.00124281019809043	up_in_EMT
+GO:0031344	regulation of cell projection organization	332	38	433	5.40841830144749e-06	0.00216155739413979	up_in_EMT
+GO:0010975	regulation of neuron projection development	212	28	433	6.813448953588e-06	0.00216155739413979	up_in_EMT
+GO:0120035	regulation of plasma membrane bounded cell projection organization	325	37	433	8.17935623636024e-06	0.00216155739413979	up_in_EMT
+GO:0002009	morphogenesis of an epithelium	238	30	433	8.28268763279134e-06	0.00216155739413979	up_in_EMT
+GO:0048812	neuron projection morphogenesis	288	34	433	8.82303449324575e-06	0.00216155739413979	up_in_EMT
+GO:0048729	tissue morphogenesis	289	34	433	9.51465839757413e-06	0.00216155739413979	up_in_EMT
+GO:0000902	cell morphogenesis	476	48	433	1.08433098374204e-05	0.00225811927364281	up_in_EMT
+GO:0030334	regulation of cell migration	455	46	433	1.56932416113523e-05	0.00301672390667456	up_in_EMT
+GO:0016358	dendrite development	111	18	433	1.96511510911866e-05	0.00343512242874754	up_in_EMT
+GO:0120039	plasma membrane bounded cell projection morphogenesis	301	34	433	2.27247781231876e-05	0.00343512242874754	up_in_EMT
+GO:0001568	blood vessel development	314	35	433	2.28746134446721e-05	0.00343512242874754	up_in_EMT
+GO:2000145	regulation of cell motility	476	47	433	2.33681797873982e-05	0.00343512242874754	up_in_EMT
+GO:0032989	cellular component morphogenesis	368	39	433	2.50166206435083e-05	0.00347314083267373	up_in_EMT
+GO:0048858	cell projection morphogenesis	305	34	433	2.99605986767776e-05	0.00394060716280354	up_in_EMT
+GO:0009887	animal organ morphogenesis	376	39	433	4.07232747630768e-05	0.00484606969680614	up_in_EMT
+GO:0034330	cell junction organization	376	39	433	4.07232747630768e-05	0.00484606969680614	up_in_EMT
+GO:0001944	vasculature development	328	35	433	5.72818948250283e-05	0.00642349977830861	up_in_EMT
+GO:0019932	second-messenger-mediated signaling	99	16	433	5.91198458987987e-05	0.00642349977830861	up_in_EMT
+GO:0072359	circulatory system development	496	47	433	6.61153619226385e-05	0.00688426206019473	up_in_EMT
+GO:0006636	unsaturated fatty acid biosynthetic process	28	8	433	7.25226312205727e-05	0.00724936221680844	up_in_EMT
+GO:0032990	cell part morphogenesis	324	34	433	0.000102123647582587	0.00981565366572632	up_in_EMT
+GO:0048514	blood vessel morphogenesis	273	30	433	0.000115028498320673	0.0106465265667912	up_in_EMT
+GO:0048645	animal organ formation	30	8	433	0.000124315592366042	0.0110951666186693	up_in_EMT
+GO:0031345	negative regulation of cell projection organization	85	14	433	0.000138018212496244	0.0118933625182109	up_in_EMT
+GO:0001501	skeletal system development	200	24	433	0.000146029862784221	0.0121642875699256	up_in_EMT
+GO:0003279	cardiac septum development	57	11	433	0.000169278149452042	0.0135360240530415	up_in_EMT
+GO:0007186	G protein-coupled receptor signaling pathway	166	21	433	0.000180158894787762	0.0135360240530415	up_in_EMT
+GO:0048813	dendrite morphogenesis	67	12	433	0.00018220363734356	0.0135360240530415	up_in_EMT
+GO:0051216	cartilage development	77	13	433	0.000184163592558388	0.0135360240530415	up_in_EMT
+GO:1901879	regulation of protein depolymerization	58	11	433	0.000199096042820205	0.0142154574573626	up_in_EMT
+GO:0015849	organic acid transport	133	18	433	0.000222005881242623	0.0149943972223058	up_in_EMT
+GO:0046942	carboxylic acid transport	133	18	433	0.000222005881242623	0.0149943972223058	up_in_EMT
+GO:0048483	autonomic nervous system development	12	5	433	0.000240978353999015	0.0156304833451902	up_in_EMT
+GO:0007417	central nervous system development	437	41	433	0.00024393311343034	0.0156304833451902	up_in_EMT
+GO:0045669	positive regulation of osteoblast differentiation	33	8	433	0.000256172214845431	0.0160043591224683	up_in_EMT
+GO:0040017	positive regulation of locomotion	286	30	433	0.000263210684439684	0.0160430122052383	up_in_EMT
+GO:1902742	apoptotic process involved in development	19	6	433	0.000327345545450065	0.0194770599542789	up_in_EMT
+GO:0005977	glycogen metabolic process	43	9	433	0.000349763822590966	0.0203269719222052	up_in_EMT
+GO:0007389	pattern specification process	139	18	433	0.000386294196614996	0.0219397544850199	up_in_EMT
+GO:0044042	glucan metabolic process	44	9	433	0.000419395087963297	0.0232904072182284	up_in_EMT
+GO:0034329	cell junction assembly	216	24	433	0.00046848283987973	0.0240461912445999	up_in_EMT
+GO:0003281	ventricular septum development	36	8	433	0.000485139468210313	0.0240461912445999	up_in_EMT
+GO:0007188	adenylate cyclase-modulating G protein-coupled receptor signaling pathway	36	8	433	0.000485139468210313	0.0240461912445999	up_in_EMT
+GO:0006112	energy reserve metabolic process	45	9	433	0.000500044545085013	0.0240461912445999	up_in_EMT
+GO:2000027	regulation of animal organ morphogenesis	45	9	433	0.000500044545085013	0.0240461912445999	up_in_EMT
+GO:0061448	connective tissue development	107	15	433	0.00050021007172525	0.0240461912445999	up_in_EMT
+GO:0061564	axon development	230	25	433	0.000500360922256581	0.0240461912445999	up_in_EMT
+GO:0043242	negative regulation of protein-containing complex disassembly	55	10	433	0.000550713321557512	0.0254171299523605	up_in_EMT
+GO:0006937	regulation of muscle contraction	65	11	433	0.00055940061919961	0.0254171299523605	up_in_EMT
+GO:0019722	calcium-mediated signaling	65	11	433	0.00055940061919961	0.0254171299523605	up_in_EMT
+GO:0032964	collagen biosynthetic process	21	6	433	0.000597828581583979	0.0266781004531851	up_in_EMT
+GO:0070169	positive regulation of biomineral tissue development	22	6	433	0.000785561699741362	0.034440678730766	up_in_EMT
+GO:1901880	negative regulation of protein depolymerization	48	9	433	0.000821394813494199	0.0353823548317379	up_in_EMT
+GO:0016331	morphogenesis of embryonic epithelium	79	12	433	0.000872542262442647	0.0353823548317379	up_in_EMT
+GO:0048736	appendage development	79	12	433	0.000872542262442647	0.0353823548317379	up_in_EMT
+GO:0060173	limb development	79	12	433	0.000872542262442647	0.0353823548317379	up_in_EMT
+GO:0001763	morphogenesis of a branching structure	90	13	433	0.000877833533240396	0.0353823548317379	up_in_EMT
+GO:0030199	collagen fibril organization	31	7	433	0.000988551921469048	0.0379227235018834	up_in_EMT
+GO:0050848	regulation of calcium-mediated signaling	31	7	433	0.000988551921469048	0.0379227235018834	up_in_EMT
+GO:2000147	positive regulation of cell motility	282	28	433	0.00100444771649514	0.0379227235018834	up_in_EMT
+GO:0045778	positive regulation of ossification	23	6	433	0.00101573626129393	0.0379227235018834	up_in_EMT
+GO:0003013	circulatory system process	215	23	433	0.00103569193575813	0.0379227235018834	up_in_EMT
+GO:0097435	supramolecular fiber organization	484	42	433	0.00103791563087509	0.0379227235018834	up_in_EMT
+GO:0060562	epithelial tube morphogenesis	151	18	433	0.0010470860030532	0.0379227235018834	up_in_EMT
+GO:0015711	organic anion transport	164	19	433	0.00108603317767189	0.0384532206560678	up_in_EMT
+GO:0008285	negative regulation of cell population proliferation	397	36	433	0.00109250847002033	0.0384532206560678	up_in_EMT
+GO:0001657	ureteric bud development	41	8	433	0.00121281110947979	0.0404108661678667	up_in_EMT
+GO:0001823	mesonephros development	41	8	433	0.00121281110947979	0.0404108661678667	up_in_EMT
+GO:0072163	mesonephric epithelium development	41	8	433	0.00121281110947979	0.0404108661678667	up_in_EMT
+GO:0072164	mesonephric tubule development	41	8	433	0.00121281110947979	0.0404108661678667	up_in_EMT
+GO:0043651	linoleic acid metabolic process	10	4	433	0.00128103401998143	0.040433256779769	up_in_EMT
+GO:0005976	polysaccharide metabolic process	51	9	433	0.00129359724080823	0.040433256779769	up_in_EMT
+GO:0035904	aorta development	24	6	433	0.0012943819697405	0.040433256779769	up_in_EMT
+GO:0050922	negative regulation of chemotaxis	24	6	433	0.0012943819697405	0.040433256779769	up_in_EMT
+GO:0090497	mesenchymal cell migration	24	6	433	0.0012943819697405	0.040433256779769	up_in_EMT
+GO:0050767	regulation of neurogenesis	167	19	433	0.00134984652805153	0.0409801896363783	up_in_EMT
+GO:0007409	axonogenesis	206	22	433	0.00135269919631114	0.0409801896363783	up_in_EMT
+GO:0051960	regulation of nervous system development	193	21	433	0.00136549993728598	0.0409801896363783	up_in_EMT
+GO:0030335	positive regulation of cell migration	274	27	433	0.00137748536592868	0.0409801896363783	up_in_EMT
+GO:0048568	embryonic organ development	168	19	433	0.00144911521104951	0.0426039872048556	up_in_EMT
+GO:0045923	positive regulation of fatty acid metabolic process	17	5	433	0.00150872939359622	0.0429963070540106	up_in_EMT
+GO:0060914	heart formation	17	5	433	0.00150872939359622	0.0429963070540106	up_in_EMT
+GO:0021915	neural tube development	84	12	433	0.0015140756385566	0.0429963070540106	up_in_EMT
+GO:0035107	appendage morphogenesis	63	10	433	0.00164552149163122	0.0442020975429398	up_in_EMT
+GO:0035108	limb morphogenesis	63	10	433	0.00164552149163122	0.0442020975429398	up_in_EMT
+GO:0006936	muscle contraction	120	15	433	0.0016673047355473	0.0442020975429398	up_in_EMT
+GO:0032963	collagen metabolic process	43	8	433	0.00167685382145186	0.0442020975429398	up_in_EMT
+GO:0043244	regulation of protein-containing complex disassembly	85	12	433	0.00168035184737066	0.0442020975429398	up_in_EMT
+GO:0050920	regulation of chemotaxis	85	12	433	0.00168035184737066	0.0442020975429398	up_in_EMT
+GO:0061138	morphogenesis of a branching epithelium	85	12	433	0.00168035184737066	0.0442020975429398	up_in_EMT
+GO:0051261	protein depolymerization	74	11	433	0.0016987621110175	0.0442209012024244	up_in_EMT
+GO:0060485	mesenchyme development	145	17	433	0.00171747635594475	0.0442471485928447	up_in_EMT
+GO:0001654	eye development	146	17	433	0.00185119605183483	0.0471239806177413	up_in_EMT
+GO:0040013	negative regulation of locomotion	159	18	433	0.001894135775191	0.0471239806177413	up_in_EMT
+GO:0003156	regulation of animal organ formation	11	4	433	0.00192907406792848	0.0471239806177413	up_in_EMT
+GO:0006805	xenobiotic metabolic process	53	18	507	1.23187810248434e-09	3.32483899860523e-06	up_in_Metabolism
+GO:0003382	epithelial cell morphogenesis	22	10	507	2.62604463970728e-07	0.000354384724128497	up_in_Metabolism
+GO:0009410	response to xenobiotic stimulus	208	33	507	5.10405860472277e-07	0.000440058944781297	up_in_Metabolism
+GO:0071466	cellular response to xenobiotic stimulus	84	19	507	6.52180725870763e-07	0.000440058944781297	up_in_Metabolism
+GO:0030029	actin filament-based process	460	54	507	3.48467454840595e-06	0.00154170547197913	up_in_Metabolism
+GO:0002064	epithelial cell development	111	21	507	3.78390718908206e-06	0.00154170547197913	up_in_Metabolism
+GO:2000147	positive regulation of cell motility	282	38	507	4.52326918453807e-06	0.00154170547197913	up_in_Metabolism
+GO:2000145	regulation of cell motility	476	55	507	4.56970869797446e-06	0.00154170547197913	up_in_Metabolism
+GO:0030335	positive regulation of cell migration	274	37	507	5.7658159310771e-06	0.00155609049814568	up_in_Metabolism
+GO:0007015	actin filament organization	285	38	507	5.8329000518575e-06	0.00155609049814568	up_in_Metabolism
+GO:0040017	positive regulation of locomotion	286	38	507	6.34197683571787e-06	0.00155609049814568	up_in_Metabolism
+GO:0030036	actin cytoskeleton organization	424	50	507	7.23264140861399e-06	0.00156901388326288	up_in_Metabolism
+GO:0009617	response to bacterium	245	34	507	7.64337738601401e-06	0.00156901388326288	up_in_Metabolism
+GO:0019885	antigen processing and presentation of endogenous peptide antigen via MHC class I	14	7	507	8.13864185464257e-06	0.00156901388326288	up_in_Metabolism
+GO:0040012	regulation of locomotion	490	55	507	1.08986284103635e-05	0.00190489392365173	up_in_Metabolism
+GO:0001906	cell killing	67	15	507	1.12924426744823e-05	0.00190489392365173	up_in_Metabolism
+GO:0030855	epithelial cell differentiation	331	41	507	1.56004752039288e-05	0.0024768048573767	up_in_Metabolism
+GO:0030334	regulation of cell migration	455	51	507	2.41755481286205e-05	0.00328019047326093	up_in_Metabolism
+GO:0002483	antigen processing and presentation of endogenous peptide antigen	16	7	507	2.43067096944122e-05	0.00328019047326093	up_in_Metabolism
+GO:0099515	actin filament-based transport	16	7	507	2.43067096944122e-05	0.00328019047326093	up_in_Metabolism
+GO:0001909	leukocyte mediated cytotoxicity	48	12	507	2.63334574086012e-05	0.0033844762640864	up_in_Metabolism
+GO:0006749	glutathione metabolic process	35	10	507	3.56667699954587e-05	0.00437566419171559	up_in_Metabolism
+GO:0030048	actin filament-based movement	66	14	507	4.21458528948065e-05	0.00470874855310787	up_in_Metabolism
+GO:0001913	T cell mediated cytotoxicity	23	8	507	4.55088934420042e-05	0.00470874855310787	up_in_Metabolism
+GO:0002474	antigen processing and presentation of peptide antigen via MHC class I	23	8	507	4.55088934420042e-05	0.00470874855310787	up_in_Metabolism
+GO:0031343	positive regulation of cell killing	23	8	507	4.55088934420042e-05	0.00470874855310787	up_in_Metabolism
+GO:0030155	regulation of cell adhesion	394	45	507	4.71049318021166e-05	0.00470874855310787	up_in_Metabolism
+GO:0098609	cell-cell adhesion	383	44	507	4.98085454586563e-05	0.00480118800688976	up_in_Metabolism
+GO:0008544	epidermis development	182	26	507	5.51451852086645e-05	0.00513230534062708	up_in_Metabolism
+GO:0051056	regulation of small GTPase mediated signal transduction	172	25	507	5.72670751943949e-05	0.00515212786498906	up_in_Metabolism
+GO:0019883	antigen processing and presentation of endogenous antigen	18	7	507	6.05949292691437e-05	0.00527566819669093	up_in_Metabolism
+GO:0042178	xenobiotic catabolic process	13	6	507	6.66011800988444e-05	0.00561739328396191	up_in_Metabolism
+GO:0010634	positive regulation of epithelial cell migration	98	17	507	9.94832773038004e-05	0.00813652622554416	up_in_Metabolism
+GO:0050729	positive regulation of inflammatory response	47	11	507	0.000109384948984423	0.0082805382813224	up_in_Metabolism
+GO:0030050	vesicle transport along actin filament	14	6	507	0.000110448083781996	0.0082805382813224	up_in_Metabolism
+GO:0042537	benzene-containing compound metabolic process	14	6	507	0.000110448083781996	0.0082805382813224	up_in_Metabolism
+GO:0048002	antigen processing and presentation of peptide antigen	40	10	507	0.000124182444709248	0.00905860589919625	up_in_Metabolism
+GO:0019882	antigen processing and presentation	65	13	507	0.000149152414080361	0.0100358338209	up_in_Metabolism
+GO:0033627	cell adhesion mediated by integrin	41	10	507	0.000155239181670293	0.0100358338209	up_in_Metabolism
+GO:1903078	positive regulation of protein localization to plasma membrane	41	10	507	0.000155239181670293	0.0100358338209	up_in_Metabolism
+GO:0001816	cytokine production	330	38	507	0.000156087339626277	0.0100358338209	up_in_Metabolism
+GO:0042742	defense response to bacterium	83	15	507	0.0001576050942474	0.0100358338209	up_in_Metabolism
+GO:0001676	long-chain fatty acid metabolic process	57	12	507	0.000159889164245536	0.0100358338209	up_in_Metabolism
+GO:1902307	positive regulation of sodium ion transmembrane transport	10	5	507	0.000177913302627089	0.0107712109084475	up_in_Metabolism
+GO:0001912	positive regulation of leukocyte mediated cytotoxicity	21	7	507	0.00018789877417859	0.0107712109084475	up_in_Metabolism
+GO:2000649	regulation of sodium ion transmembrane transporter activity	21	7	507	0.00018789877417859	0.0107712109084475	up_in_Metabolism
+GO:0072659	protein localization to plasma membrane	185	25	507	0.00018906999950266	0.0107712109084475	up_in_Metabolism
+GO:1990778	protein localization to cell periphery	218	28	507	0.000191559141758236	0.0107712109084475	up_in_Metabolism
+GO:0046578	regulation of Ras protein signal transduction	104	17	507	0.000211107527434833	0.0115963951430845	up_in_Metabolism
+GO:0031341	regulation of cell killing	35	9	507	0.000214827623991933	0.0115963951430845	up_in_Metabolism
+GO:0090132	epithelium migration	176	24	507	0.000220173659453664	0.0116519354287341	up_in_Metabolism
+GO:0002252	immune effector process	243	30	507	0.000231914577908945	0.0120069994247742	up_in_Metabolism
+GO:0010632	regulation of epithelial cell migration	135	20	507	0.000240218332483461	0.0120069994247742	up_in_Metabolism
+GO:0090130	tissue migration	177	24	507	0.000240228962185181	0.0120069994247742	up_in_Metabolism
+GO:0001916	positive regulation of T cell mediated cytotoxicity	16	6	507	0.000264537162700857	0.0126253670085799	up_in_Metabolism
+GO:0010765	positive regulation of sodium ion transport	16	6	507	0.000264537162700857	0.0126253670085799	up_in_Metabolism
+GO:0007229	integrin-mediated signaling pathway	60	12	507	0.000266634279173417	0.0126253670085799	up_in_Metabolism
+GO:0043270	positive regulation of monoatomic ion transport	69	13	507	0.000279227830457453	0.0129937226621494	up_in_Metabolism
+GO:0006631	fatty acid metabolic process	224	28	507	0.000303037124427147	0.01386266438693	up_in_Metabolism
+GO:0002475	antigen processing and presentation via MHC class Ib	11	5	507	0.000309531423146029	0.0139237551845189	up_in_Metabolism
+GO:0034308	primary alcohol metabolic process	62	12	507	0.000367309252804366	0.0156096518663992	up_in_Metabolism
+GO:0001910	regulation of leukocyte mediated cytotoxicity	30	8	507	0.000368702226678757	0.0156096518663992	up_in_Metabolism
+GO:0032414	positive regulation of ion transmembrane transporter activity	30	8	507	0.000368702226678757	0.0156096518663992	up_in_Metabolism
+GO:0032103	positive regulation of response to external stimulus	273	32	507	0.000374463390325507	0.0156096518663992	up_in_Metabolism
+GO:0007264	small GTPase mediated signal transduction	285	33	507	0.000380880285592434	0.0156096518663992	up_in_Metabolism
+GO:0002715	regulation of natural killer cell mediated immunity	17	6	507	0.000387494136735365	0.0156096518663992	up_in_Metabolism
+GO:0042269	regulation of natural killer cell mediated cytotoxicity	17	6	507	0.000387494136735365	0.0156096518663992	up_in_Metabolism
+GO:0001819	positive regulation of cytokine production	195	25	507	0.000429906584055017	0.0166388389990411	up_in_Metabolism
+GO:0031589	cell-substrate adhesion	195	25	507	0.000429906584055017	0.0166388389990411	up_in_Metabolism
+GO:0098754	detoxification	72	13	507	0.000431537135951417	0.0166388389990411	up_in_Metabolism
+GO:0006954	inflammatory response	300	34	507	0.000463890034081598	0.0176343549575526	up_in_Metabolism
+GO:0001817	regulation of cytokine production	325	36	507	0.000492458890563344	0.018460368689312	up_in_Metabolism
+GO:0046641	positive regulation of alpha-beta T cell proliferation	12	5	507	0.000503592080428628	0.0184975417249403	up_in_Metabolism
+GO:0010631	epithelial cell migration	175	23	507	0.0005071574982014	0.0184975417249403	up_in_Metabolism
+GO:0051336	regulation of hydrolase activity	388	41	507	0.000543161567221973	0.0195465742657614	up_in_Metabolism
+GO:0001914	regulation of T cell mediated cytotoxicity	18	6	507	0.000550943740468475	0.0195657520463739	up_in_Metabolism
+GO:0120254	olefinic compound metabolic process	74	13	507	0.000568184481605284	0.0199159729331514	up_in_Metabolism
+GO:1990748	cellular detoxification	65	12	507	0.000577480487887862	0.0199823056001197	up_in_Metabolism
+GO:0002456	T cell mediated immunity	48	10	507	0.000610941642455086	0.0206116436623284	up_in_Metabolism
+GO:0043271	negative regulation of monoatomic ion transport	48	10	507	0.000610941642455086	0.0206116436623284	up_in_Metabolism
+GO:0050830	defense response to Gram-positive bacterium	25	7	507	0.000624590845774476	0.0207200660316003	up_in_Metabolism
+GO:0016101	diterpenoid metabolic process	40	9	507	0.000629509231045285	0.0207200660316003	up_in_Metabolism
+GO:0043588	skin development	156	21	507	0.000638997992218313	0.020778982903581	up_in_Metabolism
+GO:1905477	positive regulation of protein localization to membrane	66	12	507	0.000666831861541471	0.0214259427892908	up_in_Metabolism
+GO:0002697	regulation of immune effector process	146	20	507	0.000682032229333685	0.0216565292584896	up_in_Metabolism
+GO:0032411	positive regulation of transporter activity	33	8	507	0.000741262018803901	0.0224849666648592	up_in_Metabolism
+GO:0032611	interleukin-1 beta production	33	8	507	0.000741262018803901	0.0224849666648592	up_in_Metabolism
+GO:0032651	regulation of interleukin-1 beta production	33	8	507	0.000741262018803901	0.0224849666648592	up_in_Metabolism
+GO:0032101	regulation of response to external stimulus	483	48	507	0.000749464297756224	0.0224849666648592	up_in_Metabolism
+GO:0034097	response to cytokine	432	44	507	0.000749776583859698	0.0224849666648592	up_in_Metabolism
+GO:0035239	tube morphogenesis	382	40	507	0.000759291915005305	0.0225200975670255	up_in_Metabolism
+GO:0097435	supramolecular fiber organization	484	48	507	0.000784342086691344	0.0230083317748251	up_in_Metabolism
+GO:0048514	blood vessel morphogenesis	273	31	507	0.000792802836257403	0.0230083317748251	up_in_Metabolism
+GO:0001525	angiogenesis	238	28	507	0.000810717915202314	0.0232779537567132	up_in_Metabolism
+GO:1904377	positive regulation of protein localization to cell periphery	50	10	507	0.000857663759731117	0.0243666788159399	up_in_Metabolism
+GO:0097237	cellular response to toxic substance	68	12	507	0.000880522674893652	0.0247555281201871	up_in_Metabolism
+GO:0042445	hormone metabolic process	97	15	507	0.000895609214084533	0.0249200955547851	up_in_Metabolism
+GO:0002709	regulation of T cell mediated immunity	34	8	507	0.000917417196864449	0.0250112021650217	up_in_Metabolism
+GO:0030866	cortical actin cytoskeleton organization	34	8	507	0.000917417196864449	0.0250112021650217	up_in_Metabolism
+GO:0007265	Ras protein signal transduction	195	24	507	0.0010031109258001	0.0269553471559406	up_in_Metabolism

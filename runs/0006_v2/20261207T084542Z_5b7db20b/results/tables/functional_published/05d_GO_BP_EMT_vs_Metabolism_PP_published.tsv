@@ -1,0 +1,201 @@
+id	term	set_size	overlap	n_query	p	padj	direction
+GO:0032989	cellular component morphogenesis	172	25	183	0.000166812639285111	0.200303696931278	up_in_EMT
+GO:0007010	cytoskeleton organization	418	46	183	0.000346056722771331	0.200303696931278	up_in_EMT
+GO:1901888	regulation of cell junction assembly	38	9	183	0.000757840886291573	0.200303696931278	up_in_EMT
+GO:0030030	cell projection organization	292	34	183	0.000891875144507459	0.200303696931278	up_in_EMT
+GO:0032990	cell part morphogenesis	150	21	183	0.000961810885626572	0.200303696931278	up_in_EMT
+GO:0000902	cell morphogenesis	238	29	183	0.00108485333870231	0.200303696931278	up_in_EMT
+GO:0048858	cell projection morphogenesis	145	20	183	0.0015414194655715	0.200303696931278	up_in_EMT
+GO:0007018	microtubule-based movement	68	12	183	0.00174417658016563	0.200303696931278	up_in_EMT
+GO:0031175	neuron projection development	202	25	183	0.00197762612708733	0.200303696931278	up_in_EMT
+GO:0120036	plasma membrane bounded cell projection organization	282	32	183	0.00200372076108508	0.200303696931278	up_in_EMT
+GO:1902414	protein localization to cell junction	28	7	183	0.00212117876228479	0.200303696931278	up_in_EMT
+GO:0044087	regulation of cellular component biogenesis	237	28	183	0.00215401526288093	0.200303696931278	up_in_EMT
+GO:0051493	regulation of cytoskeleton organization	152	20	183	0.00275607063189706	0.200303696931278	up_in_EMT
+GO:0061564	axon development	91	14	183	0.00287418434039262	0.200303696931278	up_in_EMT
+GO:0120035	regulation of plasma membrane bounded cell projection organization	142	19	183	0.00289795162350441	0.200303696931278	up_in_EMT
+GO:0097435	supramolecular fiber organization	197	24	183	0.00302721666542228	0.200303696931278	up_in_EMT
+GO:0045669	positive regulation of osteoblast differentiation	10	4	183	0.0031754380400027	0.200303696931278	up_in_EMT
+GO:0048489	synaptic vesicle transport	10	4	183	0.0031754380400027	0.200303696931278	up_in_EMT
+GO:0048667	cell morphogenesis involved in neuron differentiation	112	16	183	0.00319637504061239	0.200303696931278	up_in_EMT
+GO:1902903	regulation of supramolecular fiber organization	112	16	183	0.00319637504061239	0.200303696931278	up_in_EMT
+GO:0050770	regulation of axonogenesis	30	7	183	0.00324593905786177	0.200303696931278	up_in_EMT
+GO:0008089	anterograde axonal transport	16	5	183	0.00328777993772035	0.200303696931278	up_in_EMT
+GO:1990138	neuron projection extension	38	8	183	0.00333207861457719	0.200303696931278	up_in_EMT
+GO:0120039	plasma membrane bounded cell projection morphogenesis	144	19	183	0.00340700831066668	0.200303696931278	up_in_EMT
+GO:0048585	negative regulation of response to stimulus	294	32	183	0.00395270726853043	0.202100020879682	up_in_EMT
+GO:0048812	neuron projection morphogenesis	136	18	183	0.00420825193840413	0.202100020879682	up_in_EMT
+GO:0031344	regulation of cell projection organization	147	19	183	0.00430929637658447	0.202100020879682	up_in_EMT
+GO:0034332	adherens junction organization	17	5	183	0.00440387991416313	0.202100020879682	up_in_EMT
+GO:0048675	axon extension	24	6	183	0.00443054651599474	0.202100020879682	up_in_EMT
+GO:0006999	nuclear pore organization	11	4	183	0.00472664825586783	0.202100020879682	up_in_EMT
+GO:0046931	pore complex assembly	11	4	183	0.00472664825586783	0.202100020879682	up_in_EMT
+GO:0060428	lung epithelium development	11	4	183	0.00472664825586783	0.202100020879682	up_in_EMT
+GO:0097479	synaptic vesicle localization	11	4	183	0.00472664825586783	0.202100020879682	up_in_EMT
+GO:0048588	developmental cell growth	49	9	183	0.00496577677916858	0.20339382474286	up_in_EMT
+GO:0007017	microtubule-based process	217	25	183	0.00529239327278599	0.20339382474286	up_in_EMT
+GO:0030036	actin cytoskeleton organization	206	24	183	0.00544838151909344	0.20339382474286	up_in_EMT
+GO:0048666	neuron development	218	25	183	0.00562289337432893	0.20339382474286	up_in_EMT
+GO:0010975	regulation of neuron projection development	98	14	183	0.00574171548575252	0.20339382474286	up_in_EMT
+GO:0051893	regulation of focal adhesion assembly	18	5	183	0.00576594825635321	0.20339382474286	up_in_EMT
+GO:0090109	regulation of cell-substrate junction assembly	18	5	183	0.00576594825635321	0.20339382474286	up_in_EMT
+GO:0060485	mesenchyme development	69	11	183	0.00610075530437327	0.209955261816358	up_in_EMT
+GO:0048638	regulation of developmental growth	60	10	183	0.00640775091590415	0.214344172240912	up_in_EMT
+GO:0001837	epithelial to mesenchymal transition	51	9	183	0.00653210446942538	0.214344172240912	up_in_EMT
+GO:0008088	axo-dendritic transport	26	6	183	0.00676003513194549	0.216782035708525	up_in_EMT
+GO:0009968	negative regulation of signal transduction	246	27	183	0.007337658056276	0.222671331340967	up_in_EMT
+GO:0150116	regulation of cell-substrate junction organization	19	5	183	0.00740021122624013	0.222671331340967	up_in_EMT
+GO:0048699	generation of neurons	270	29	183	0.0074171173444546	0.222671331340967	up_in_EMT
+GO:0030182	neuron differentiation	259	28	183	0.00779648360928093	0.229184132764487	up_in_EMT
+GO:0007409	axonogenesis	82	12	183	0.00853306136483731	0.245717338485417	up_in_EMT
+GO:0032232	negative regulation of actin filament bundle assembly	13	4	183	0.00919222828997315	0.249372631241936	up_in_EMT
+GO:0051497	negative regulation of stress fiber assembly	13	4	183	0.00919222828997315	0.249372631241936	up_in_EMT
+GO:0110020	regulation of actomyosin structure organization	36	7	183	0.00939633423285978	0.249372631241936	up_in_EMT
+GO:0030029	actin filament-based process	227	25	183	0.00944902217026889	0.249372631241936	up_in_EMT
+GO:0050793	regulation of developmental process	490	46	183	0.0101257112905159	0.249372631241936	up_in_EMT
+GO:0050790	regulation of catalytic activity	301	31	183	0.0103812654791936	0.249372631241936	up_in_EMT
+GO:0030010	establishment of cell polarity	55	9	183	0.0107777008370788	0.249372631241936	up_in_EMT
+GO:0060560	developmental growth involved in morphogenesis	55	9	183	0.0107777008370788	0.249372631241936	up_in_EMT
+GO:0010970	transport along microtubule	46	8	183	0.0111190682824985	0.249372631241936	up_in_EMT
+GO:0016055	Wnt signaling pathway	106	14	183	0.0114612616227425	0.249372631241936	up_in_EMT
+GO:0198738	cell-cell signaling by wnt	106	14	183	0.0114612616227425	0.249372631241936	up_in_EMT
+GO:0061387	regulation of extent of cell growth	21	5	183	0.0115852489620372	0.249372631241936	up_in_EMT
+GO:0062207	regulation of pattern recognition receptor signaling pathway	21	5	183	0.0115852489620372	0.249372631241936	up_in_EMT
+GO:0098930	axonal transport	21	5	183	0.0115852489620372	0.249372631241936	up_in_EMT
+GO:0007399	nervous system development	442	42	183	0.0116548613921078	0.249372631241936	up_in_EMT
+GO:0033043	regulation of organelle organization	316	32	183	0.0117604864373017	0.249372631241936	up_in_EMT
+GO:0001825	blastocyst formation	14	4	183	0.0121946928105554	0.249372631241936	up_in_EMT
+GO:0008589	regulation of smoothened signaling pathway	14	4	183	0.0121946928105554	0.249372631241936	up_in_EMT
+GO:0047496	vesicle transport along microtubule	14	4	183	0.0121946928105554	0.249372631241936	up_in_EMT
+GO:0150105	protein localization to cell-cell junction	14	4	183	0.0121946928105554	0.249372631241936	up_in_EMT
+GO:0022008	neurogenesis	318	32	183	0.0128677375303905	0.255530308064858	up_in_EMT
+GO:0019220	regulation of phosphate metabolic process	245	26	183	0.0130444850628285	0.255530308064858	up_in_EMT
+GO:0051174	regulation of phosphorus metabolic process	245	26	183	0.0130444850628285	0.255530308064858	up_in_EMT
+GO:0048762	mesenchymal cell differentiation	57	9	183	0.0135526614254391	0.255530308064858	up_in_EMT
+GO:0010648	negative regulation of cell communication	258	27	183	0.0136686034755829	0.255530308064858	up_in_EMT
+GO:0023057	negative regulation of signaling	258	27	183	0.0136686034755829	0.255530308064858	up_in_EMT
+GO:0010717	regulation of epithelial to mesenchymal transition	30	6	183	0.0138845267637485	0.255530308064858	up_in_EMT
+GO:0065009	regulation of molecular function	421	40	183	0.0139765780380149	0.255530308064858	up_in_EMT
+GO:0034329	cell junction assembly	98	13	183	0.0141426217794957	0.255530308064858	up_in_EMT
+GO:0099111	microtubule-based transport	48	8	183	0.0143067996719516	0.255530308064858	up_in_EMT
+GO:0006469	negative regulation of protein kinase activity	39	7	183	0.0145589248155432	0.256783036434143	up_in_EMT
+GO:0031111	negative regulation of microtubule polymerization or depolymerization	15	4	183	0.0157597295348135	0.268109700979584	up_in_EMT
+GO:0032091	negative regulation of protein binding	15	4	183	0.0157597295348135	0.268109700979584	up_in_EMT
+GO:0022603	regulation of anatomical structure morphogenesis	201	22	183	0.015771158881152	0.268109700979584	up_in_EMT
+GO:1902904	negative regulation of supramolecular fiber organization	49	8	183	0.0161294382851776	0.270936159766495	up_in_EMT
+GO:0031345	negative regulation of cell projection organization	40	7	183	0.0166590204717032	0.276539739830273	up_in_EMT
+GO:0043086	negative regulation of catalytic activity	91	12	183	0.0189340377692755	0.307584941287502	up_in_EMT
+GO:0031109	microtubule polymerization or depolymerization	41	7	183	0.0189651948207035	0.307584941287502	up_in_EMT
+GO:0099518	vesicle cytoskeletal trafficking	16	4	183	0.0199170460671779	0.309264759326992	up_in_EMT
+GO:0030334	regulation of cell migration	182	20	183	0.0202147299691599	0.309264759326992	up_in_EMT
+GO:1903313	positive regulation of mRNA metabolic process	51	8	183	0.0202694515728285	0.309264759326992	up_in_EMT
+GO:0030509	BMP signaling pathway	24	5	183	0.0204906364551819	0.309264759326992	up_in_EMT
+GO:0050768	negative regulation of neurogenesis	24	5	183	0.0204906364551819	0.309264759326992	up_in_EMT
+GO:0060348	bone development	24	5	183	0.0204906364551819	0.309264759326992	up_in_EMT
+GO:0048589	developmental growth	125	15	183	0.0207412837274119	0.309264759326992	up_in_EMT
+GO:0033673	negative regulation of kinase activity	42	7	183	0.0214867484459877	0.309264759326992	up_in_EMT
+GO:0051261	protein depolymerization	42	7	183	0.0214867484459877	0.309264759326992	up_in_EMT
+GO:0051492	regulation of stress fiber assembly	33	6	183	0.0218517333787116	0.309264759326992	up_in_EMT
+GO:0016049	cell growth	115	14	183	0.0224113932319478	0.309264759326992	up_in_EMT
+GO:0030705	cytoskeleton-dependent intracellular transport	52	8	183	0.0226010806024681	0.309264759326992	up_in_EMT
+GO:0051494	negative regulation of cytoskeleton organization	52	8	183	0.0226010806024681	0.309264759326992	up_in_EMT
+GO:0030041	actin filament polymerization	43	16	258	8.28122034214888e-07	0.00142354177681539	up_in_Metabolism
+GO:0008154	actin polymerization or depolymerization	56	18	258	2.03590898683657e-06	0.00145687738757628	up_in_Metabolism
+GO:0008064	regulation of actin polymerization or depolymerization	42	15	258	3.39005791175399e-06	0.00145687738757628	up_in_Metabolism
+GO:0030832	regulation of actin filament length	42	15	258	3.39005791175399e-06	0.00145687738757628	up_in_Metabolism
+GO:0007015	actin filament organization	128	28	258	1.65633125557526e-05	0.00471873500968214	up_in_Metabolism
+GO:0051258	protein polymerization	76	20	258	1.69790962002919e-05	0.00471873500968214	up_in_Metabolism
+GO:0030833	regulation of actin filament polymerization	37	13	258	1.92153258102239e-05	0.00471873500968214	up_in_Metabolism
+GO:0032271	regulation of protein polymerization	61	17	258	3.33366591694165e-05	0.00716321463902838	up_in_Metabolism
+GO:0030029	actin filament-based process	227	40	258	6.14708621251088e-05	0.0117409346658958	up_in_Metabolism
+GO:0030036	actin cytoskeleton organization	206	37	258	7.88376425741492e-05	0.0135521907584962	up_in_Metabolism
+GO:0030835	negative regulation of actin filament depolymerization	14	7	258	0.00013331370109616	0.0208332956531181	up_in_Metabolism
+GO:0110053	regulation of actin filament organization	78	18	258	0.000285976883239734	0.040966188524092	up_in_Metabolism
+GO:0007010	cytoskeleton organization	418	60	258	0.000428572493113402	0.053888194528569	up_in_Metabolism
+GO:0030837	negative regulation of actin filament polymerization	21	8	258	0.000439024636702356	0.053888194528569	up_in_Metabolism
+GO:1990778	protein localization to cell periphery	81	18	258	0.000470228573547722	0.053888194528569	up_in_Metabolism
+GO:0030834	regulation of actin filament depolymerization	17	7	258	0.000585768605626136	0.0612450162982194	up_in_Metabolism
+GO:0032273	positive regulation of protein polymerization	27	9	258	0.000605680789453013	0.0612450162982194	up_in_Metabolism
+GO:0032956	regulation of actin cytoskeleton organization	90	19	258	0.000651725956587647	0.0622398288541202	up_in_Metabolism
+GO:0051693	actin filament capping	13	6	258	0.000716146731284922	0.0647924332146726	up_in_Metabolism
+GO:0032970	regulation of actin filament-based process	102	20	258	0.00126916257588054	0.0993978417338459	up_in_Metabolism
+GO:0034220	monoatomic ion transmembrane transport	102	20	258	0.00126916257588054	0.0993978417338459	up_in_Metabolism
+GO:0035633	maintenance of blood-brain barrier	10	5	258	0.00132993040132545	0.0993978417338459	up_in_Metabolism
+GO:0071715	icosanoid transport	10	5	258	0.00132993040132545	0.0993978417338459	up_in_Metabolism
+GO:1901880	negative regulation of protein depolymerization	25	8	258	0.00165754382302658	0.118721576324279	up_in_Metabolism
+GO:0043242	negative regulation of protein-containing complex disassembly	26	8	258	0.00219856885912105	0.151173594753163	up_in_Metabolism
+GO:0051056	regulation of small GTPase mediated signal transduction	100	19	258	0.002462857610876	0.153424493911385	up_in_Metabolism
+GO:0030042	actin filament depolymerization	21	7	258	0.00249906098284979	0.153424493911385	up_in_Metabolism
+GO:0071805	potassium ion transmembrane transport	21	7	258	0.00249906098284979	0.153424493911385	up_in_Metabolism
+GO:0032272	negative regulation of protein polymerization	27	8	258	0.00286925857266548	0.170077775393516	up_in_Metabolism
+GO:0065008	regulation of biological quality	462	61	258	0.00346705704477618	0.198662368665675	up_in_Metabolism
+GO:0003013	circulatory system process	89	17	258	0.00389569462266407	0.216022550205146	up_in_Metabolism
+GO:1902903	regulation of supramolecular fiber organization	112	20	258	0.00408335460726985	0.217716653747593	up_in_Metabolism
+GO:0072659	protein localization to plasma membrane	68	14	258	0.00426396707418029	0.217716653747593	up_in_Metabolism
+GO:0031333	negative regulation of protein-containing complex assembly	41	10	258	0.00430620490251201	0.217716653747593	up_in_Metabolism
+GO:0006096	glycolytic process	29	8	258	0.00468009640335934	0.229859591924992	up_in_Metabolism
+GO:0043254	regulation of protein-containing complex assembly	106	19	258	0.00487720028966162	0.231624036001411	up_in_Metabolism
+GO:0048013	ephrin receptor signaling pathway	18	6	258	0.00512025210474323	0.231624036001411	up_in_Metabolism
+GO:0061515	myeloid cell development	18	6	258	0.00512025210474323	0.231624036001411	up_in_Metabolism
+GO:0030838	positive regulation of actin filament polymerization	13	5	258	0.00532928168366831	0.234898338826303	up_in_Metabolism
+GO:0097435	supramolecular fiber organization	197	30	258	0.00600315601942171	0.257985629934648	up_in_Metabolism
+GO:0032535	regulation of cellular component size	86	16	258	0.00660353374790214	0.276865232015702	up_in_Metabolism
+GO:0034330	cell junction organization	166	26	258	0.00717516323373926	0.289861375303087	up_in_Metabolism
+GO:0007044	cell-substrate junction assembly	31	8	258	0.0072603563143886	0.289861375303087	up_in_Metabolism
+GO:0098657	import into cell	150	24	258	0.00741937202637336	0.289861375303087	up_in_Metabolism
+GO:0150105	protein localization to cell-cell junction	14	5	258	0.00764928733908042	0.292202776352872	up_in_Metabolism
+GO:0008015	blood circulation	66	13	258	0.00857080912575458	0.305673017534271	up_in_Metabolism
+GO:0090066	regulation of anatomical structure size	96	17	258	0.00861515307745265	0.305673017534271	up_in_Metabolism
+GO:0150115	cell-substrate junction organization	32	8	258	0.00889521792184513	0.305673017534271	up_in_Metabolism
+GO:1901879	regulation of protein depolymerization	32	8	258	0.00889521792184513	0.305673017534271	up_in_Metabolism
+GO:0140352	export from cell	136	22	258	0.00899274692676698	0.305673017534271	up_in_Metabolism
+GO:0086003	cardiac muscle cell contraction	20	6	258	0.00906883298094695	0.305673017534271	up_in_Metabolism
+GO:0098662	inorganic cation transmembrane transport	82	15	258	0.00988192305098978	0.320560759095646	up_in_Metabolism
+GO:0006811	monoatomic ion transport	129	21	258	0.00988349053639864	0.320560759095646	up_in_Metabolism
+GO:0045216	cell-cell junction organization	60	12	258	0.0100724693475624	0.320640274230735	up_in_Metabolism
+GO:0034329	cell junction assembly	98	17	258	0.0105887977926966	0.330861975070409	up_in_Metabolism
+GO:0006090	pyruvate metabolic process	33	8	258	0.010790497997652	0.330861975070409	up_in_Metabolism
+GO:0043114	regulation of vascular permeability	10	4	258	0.0109953414094436	0.330861975070409	up_in_Metabolism
+GO:0098660	inorganic ion transmembrane transport	91	16	258	0.0114429667462649	0.330861975070409	up_in_Metabolism
+GO:0006813	potassium ion transport	27	7	258	0.0115484109972219	0.330861975070409	up_in_Metabolism
+GO:0007626	locomotory behavior	27	7	258	0.0115484109972219	0.330861975070409	up_in_Metabolism
+GO:0098655	monoatomic cation transmembrane transport	85	15	258	0.0136959782643507	0.35943480267473	up_in_Metabolism
+GO:0003008	system process	235	33	258	0.0137878441621974	0.35943480267473	up_in_Metabolism
+GO:0010876	lipid localization	70	13	258	0.014028545274894	0.35943480267473	up_in_Metabolism
+GO:0001508	action potential	28	7	258	0.0141680597900254	0.35943480267473	up_in_Metabolism
+GO:0006897	endocytosis	117	19	258	0.014215415234135	0.35943480267473	up_in_Metabolism
+GO:0006110	regulation of glycolytic process	16	5	258	0.0142184796869585	0.35943480267473	up_in_Metabolism
+GO:0034341	response to type II interferon	16	5	258	0.0142184796869585	0.35943480267473	up_in_Metabolism
+GO:0071346	cellular response to type II interferon	16	5	258	0.0142184796869585	0.35943480267473	up_in_Metabolism
+GO:0006869	lipid transport	63	12	258	0.0147996460534762	0.368704225593124	up_in_Metabolism
+GO:0016192	vesicle-mediated transport	263	36	258	0.015090973506668	0.370591192256603	up_in_Metabolism
+GO:0016052	carbohydrate catabolic process	35	8	258	0.0154536290445784	0.374151948276482	up_in_Metabolism
+GO:1902904	negative regulation of supramolecular fiber organization	49	10	258	0.0158576205110113	0.375017971903923	up_in_Metabolism
+GO:0003018	vascular process in circulatory system	42	9	258	0.0159257195747448	0.375017971903923	up_in_Metabolism
+GO:0055082	intracellular chemical homeostasis	103	17	258	0.0171126128547017	0.397521371584218	up_in_Metabolism
+GO:0006820	monoatomic anion transport	23	6	258	0.0184776996508598	0.404687838327588	up_in_Metabolism
+GO:0071326	cellular response to monosaccharide stimulus	23	6	258	0.0184776996508598	0.404687838327588	up_in_Metabolism
+GO:0071331	cellular response to hexose stimulus	23	6	258	0.0184776996508598	0.404687838327588	up_in_Metabolism
+GO:0070588	calcium ion transmembrane transport	43	9	258	0.0185009430153048	0.404687838327588	up_in_Metabolism
+GO:0034332	adherens junction organization	17	5	258	0.0185982194461195	0.404687838327588	up_in_Metabolism
+GO:0001889	liver development	30	7	258	0.0206334023999038	0.432349268261757	up_in_Metabolism
+GO:0031334	positive regulation of protein-containing complex assembly	51	10	258	0.0207766345525617	0.432349268261757	up_in_Metabolism
+GO:1904375	regulation of protein localization to cell periphery	37	8	258	0.0214276424375717	0.432349268261757	up_in_Metabolism
+GO:0002220	innate immune response activating cell surface receptor signaling pathway	12	4	258	0.0222129085460405	0.432349268261757	up_in_Metabolism
+GO:0071322	cellular response to carbohydrate stimulus	24	6	258	0.0227093955867297	0.432349268261757	up_in_Metabolism
+GO:1904377	positive regulation of protein localization to cell periphery	24	6	258	0.0227093955867297	0.432349268261757	up_in_Metabolism
+GO:0042592	homeostatic process	253	34	258	0.0233647528468083	0.432349268261757	up_in_Metabolism
+GO:0051494	negative regulation of cytoskeleton organization	52	10	258	0.0236162768746848	0.432349268261757	up_in_Metabolism
+GO:0010466	negative regulation of peptidase activity	18	5	258	0.0237820530389566	0.432349268261757	up_in_Metabolism
+GO:0010951	negative regulation of endopeptidase activity	18	5	258	0.0237820530389566	0.432349268261757	up_in_Metabolism
+GO:0015718	monocarboxylic acid transport	18	5	258	0.0237820530389566	0.432349268261757	up_in_Metabolism
+GO:0051893	regulation of focal adhesion assembly	18	5	258	0.0237820530389566	0.432349268261757	up_in_Metabolism
+GO:0060291	long-term synaptic potentiation	18	5	258	0.0237820530389566	0.432349268261757	up_in_Metabolism
+GO:0090109	regulation of cell-substrate junction assembly	18	5	258	0.0237820530389566	0.432349268261757	up_in_Metabolism
+GO:1903078	positive regulation of protein localization to plasma membrane	18	5	258	0.0237820530389566	0.432349268261757	up_in_Metabolism
+GO:0046903	secretion	140	21	258	0.0238936477515223	0.432349268261757	up_in_Metabolism
+GO:0061008	hepaticobiliary system development	31	7	258	0.0245338741748458	0.437279004251664	up_in_Metabolism
+GO:0007417	central nervous system development	192	27	258	0.0246748478257193	0.437279004251664	up_in_Metabolism
+GO:0060627	regulation of vesicle-mediated transport	84	14	258	0.0270225242048522	0.472408938845939	up_in_Metabolism
+GO:0070252	actin-mediated cell contraction	25	6	258	0.0275481084155203	0.472408938845939	up_in_Metabolism
+GO:0006887	exocytosis	61	11	258	0.028187734964433	0.472408938845939	up_in_Metabolism
