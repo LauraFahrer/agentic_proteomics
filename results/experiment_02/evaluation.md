@@ -28,6 +28,8 @@
 
 3. Kinase-activity analysis:
 
+| Analysis | Result 0006 | Result 0007 | Verdict |
+| --- | --- | --- | ---|
 | PTM-SEA | - not run (only as Github code available) | - CDK4- and CDK6-signatures in EMT significantly higher<br>- confirmes paper findings | |
 | Kinome clustering/differential kinases | - confirms EMT/Metabloite classification | | |
 | Outlier kinases | - mostly reproduced<br>- e.g. ERBB2 in N87 und FGFR2 in KatoIII | | |
