@@ -1,0 +1,438 @@
+{
+ "kinases_mapped": {
+  "WP_quantms": 158,
+  "WP_published": 147,
+  "PP": 122,
+  "YP": 129,
+  "YP_tyrosine_kinases": 45,
+  "paper": {
+   "WP": 198,
+   "PP": 193,
+   "YP": 140
+  }
+ },
+ "outlier_kinases_n": {
+  "WP": 96,
+  "PP": 97,
+  "YP": 106,
+  "union": 194,
+  "paper_union": 124
+ },
+ "outlier_checks": {
+  "ERBB2 protein high in N87 (WP)": [
+   {
+    "feature": "ERBB2",
+    "top_line": "N87",
+    "z_in_line": 3.086509311276124,
+    "rank_of_line": 1
+   }
+  ],
+  "CDK12 protein high in N87 (WP)": [
+   {
+    "feature": "CDK12",
+    "top_line": "N87",
+    "z_in_line": 3.034568232993228,
+    "rank_of_line": 1
+   }
+  ],
+  "ERBB2 phosphosites high in N87 (PP)": [
+   {
+    "feature": "ERBB2_S1054",
+    "top_line": "N87",
+    "z_in_line": 3.0340514990266736,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "ERBB2_S1073",
+    "top_line": "eAGS",
+    "z_in_line": 1.0096717142770335,
+    "rank_of_line": 3
+   },
+   {
+    "feature": "ERBB2_S1078",
+    "top_line": "N87",
+    "z_in_line": 3.304680358010517,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "ERBB2_S1083",
+    "top_line": "N87",
+    "z_in_line": 3.3023690111335036,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "ERBB2_S1100",
+    "top_line": "N87",
+    "z_in_line": 2.623275602114463,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "ERBB2_S1107",
+    "top_line": "N87",
+    "z_in_line": 3.0748318371522383,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "ERBB2_T1060",
+    "top_line": "N87",
+    "z_in_line": 1.6260790085763361,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "ERBB2_T1166",
+    "top_line": "N87",
+    "z_in_line": 3.1066283716985454,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "ERBB2_T701",
+    "top_line": "N87",
+    "z_in_line": 2.616831492261548,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "ERBB2_Y877",
+    "top_line": "N87",
+    "z_in_line": 3.0242696139252807,
+    "rank_of_line": 1
+   }
+  ],
+  "CDK12 phosphosites high in N87 (PP)": [
+   {
+    "feature": "CDK12_S1083",
+    "top_line": "eAGS",
+    "z_in_line": 0.7418231436153299,
+    "rank_of_line": 3
+   },
+   {
+    "feature": "CDK12_S274",
+    "top_line": "N87",
+    "z_in_line": 1.7245921433978884,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S276",
+    "top_line": "N87",
+    "z_in_line": 1.7245921433978884,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S323",
+    "top_line": "N87",
+    "z_in_line": 1.7040833462607488,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S325",
+    "top_line": "N87",
+    "z_in_line": 1.5284593594159497,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S332",
+    "top_line": "N87",
+    "z_in_line": 2.1007143916305777,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S333",
+    "top_line": "N87",
+    "z_in_line": 2.2017219791796627,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S334",
+    "top_line": "N87",
+    "z_in_line": 1.7036280849618308,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S341",
+    "top_line": "N87",
+    "z_in_line": 2.368396521747623,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S343",
+    "top_line": "N87",
+    "z_in_line": 2.4160490384920887,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S345",
+    "top_line": "N87",
+    "z_in_line": 2.443378006275486,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S349",
+    "top_line": "NCC24",
+    "z_in_line": 0.4429719914756455,
+    "rank_of_line": 5
+   },
+   {
+    "feature": "CDK12_S383",
+    "top_line": "N87",
+    "z_in_line": 1.4869589307933322,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S385",
+    "top_line": "N87",
+    "z_in_line": 1.515179799149499,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S423",
+    "top_line": "N87",
+    "z_in_line": 1.8489252646471532,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S644",
+    "top_line": "NCC24",
+    "z_in_line": 1.4251410429380507,
+    "rank_of_line": 2
+   },
+   {
+    "feature": "CDK12_S681",
+    "top_line": "N87",
+    "z_in_line": 1.9392581652452192,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_S685",
+    "top_line": "N87",
+    "z_in_line": 1.89217728717557,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CDK12_T514",
+    "top_line": "TMK1",
+    "z_in_line": -0.18549945689077166,
+    "rank_of_line": 6
+   },
+   {
+    "feature": "CDK12_T893",
+    "top_line": "eAGS",
+    "z_in_line": 0.17616378782091985,
+    "rank_of_line": 9
+   }
+  ],
+  "FGFR2 pY high in KatoIII (YP)": [
+   {
+    "feature": "FGFR2_Y608",
+    "top_line": "KatoIII",
+    "z_in_line": 3.362155399286563,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "FGFR2_Y586",
+    "top_line": "KatoIII",
+    "z_in_line": 3.0817762804251685,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "FGFR2_Y657",
+    "top_line": "KatoIII",
+    "z_in_line": 3.0506576357318957,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "FGFR2_Y656",
+    "top_line": "KatoIII",
+    "z_in_line": 2.516881380559326,
+    "rank_of_line": 1
+   }
+  ],
+  "FGFR2 pS/T high in KatoIII (PP)": [
+   {
+    "feature": "FGFR2_S453",
+    "top_line": "KatoIII",
+    "z_in_line": 3.029095306594281,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "FGFR2_Y586",
+    "top_line": "KatoIII",
+    "z_in_line": 3.085242451562685,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "FGFR2_Y588",
+    "top_line": "KatoIII",
+    "z_in_line": 2.506341921294464,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "FGFR2_Y656",
+    "top_line": "KatoIII",
+    "z_in_line": 3.3843378317337303,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "FGFR2_Y657",
+    "top_line": "KatoIII",
+    "z_in_line": 3.2552449116212907,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "FGFR2_S432",
+    "top_line": "KatoIII",
+    "z_in_line": 3.05084976420865,
+    "rank_of_line": 1
+   }
+  ],
+  "CSNK1D_S384 high in MKN28 (PP)": [
+   {
+    "feature": "CSNK1D_S382",
+    "top_line": "MKN28",
+    "z_in_line": 1.9985509853365901,
+    "rank_of_line": 1
+   },
+   {
+    "feature": "CSNK1D_S384",
+    "top_line": "MKN28",
+    "z_in_line": 2.9281359425380473,
+    "rank_of_line": 1
+   }
+  ],
+  "CSNK1E_S389 high in MKN28 (PP)": [
+   {
+    "feature": "CSNK1E_S389",
+    "top_line": "MKN28",
+    "z_in_line": 2.218726377544425,
+    "rank_of_line": 1
+   }
+  ]
+ },
+ "S6G_CDK4_6_YCCEL1_vs_MKN28": {
+  "CDK4_WP_quantms": {
+   "log2FC_YCCEL1_vs_MKN28": 1.0671430771121777,
+   "p": 0.16727366317343037
+  },
+  "CDK4_WP_published": {
+   "log2FC_YCCEL1_vs_MKN28": 1.1630757450466334,
+   "p": 0.00010104900905208513
+  },
+  "CDK6_WP_quantms": {
+   "log2FC_YCCEL1_vs_MKN28": 1.924832181068627,
+   "p": 0.018684881804858215
+  },
+  "CDK6_WP_published": {
+   "log2FC_YCCEL1_vs_MKN28": 1.631165334351934,
+   "p": 0.021432975517692316
+  }
+ },
+ "inka_kinases_scored": 30,
+ "inka_top_tier": [
+  {
+   "kinase": "EPHA2",
+   "n_samples_top10": 28,
+   "mean_log2_INKA": 29.85515767452921
+  },
+  {
+   "kinase": "ERBB2",
+   "n_samples_top10": 25,
+   "mean_log2_INKA": 29.083456148015294
+  },
+  {
+   "kinase": "EGFR",
+   "n_samples_top10": 25,
+   "mean_log2_INKA": 28.477970018610197
+  },
+  {
+   "kinase": "SRC",
+   "n_samples_top10": 25,
+   "mean_log2_INKA": 28.311605350681756
+  },
+  {
+   "kinase": "LCK",
+   "n_samples_top10": 24,
+   "mean_log2_INKA": 28.464123987426866
+  },
+  {
+   "kinase": "ABL1",
+   "n_samples_top10": 23,
+   "mean_log2_INKA": 27.571587098403267
+  },
+  {
+   "kinase": "TYK2",
+   "n_samples_top10": 20,
+   "mean_log2_INKA": 27.48086933634784
+  },
+  {
+   "kinase": "MET",
+   "n_samples_top10": 20,
+   "mean_log2_INKA": 27.307030959812185
+  }
+ ],
+ "inka_paper_tier": [
+  "SRC",
+  "ABL1",
+  "EGFR",
+  "EPHA2",
+  "PTK2",
+  "MET"
+ ],
+ "fig7d_src_activity_spearman_vs_digitised_paper": {
+  "rho": 0.4664469269213912,
+  "p": 0.09270717009687969,
+  "reproduced_order_low_to_high": [
+   "N87",
+   "KatoIII",
+   "TMK1",
+   "AGS",
+   "AZ521",
+   "SNU1750",
+   "MKN28",
+   "Ocum1",
+   "YCC3",
+   "SNU601",
+   "eAGS",
+   "NCC24",
+   "SNU719",
+   "YCCEL1"
+  ]
+ },
+ "fig8a": {
+  "kinases_called_any": 33,
+  "paper_kinases_called_same_side": 2,
+  "paper_kinases_called_opposite_side": 2,
+  "paper_kinases_total": 32,
+  "paper_kinases_without_PSP_substrates_in_PP": 10
+ },
+ "kinome_NMF_k2": {
+  "n_kinases": 158,
+  "cophenetic_k2": 0.8407645067424311,
+  "cophenetic_k3": 0.755222941319638,
+  "ARI_vs_integrative": 1.0,
+  "clusters_by_line": {
+   "AGS": "2",
+   "AZ521": "2",
+   "KatoIII": "1",
+   "MKN28": "2",
+   "N87": "2",
+   "NCC24": "1",
+   "Ocum1": "1",
+   "SNU1750": "2",
+   "SNU601": "1",
+   "SNU719": "1",
+   "TMK1": "2",
+   "YCC3": "1",
+   "YCCEL1": "1",
+   "eAGS": "2"
+  }
+ },
+ "fig8b_40kinases": {
+  "overlap_with_paper_list(39 legible)": 23,
+  "paper_list_present_in_WP_quantms": 29,
+  "ARI_hclust_vs_integrative": 1.0,
+  "note": "signature selected with the same labels it is then shown to separate (circular)"
+ },
+ "fig8b_paper_kinases_direction_in_quantms": {
+  "higher_in_EMT": 12,
+  "higher_in_Met": 17,
+  "adjP<0.05": 24
+ }
+}
