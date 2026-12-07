@@ -1,9 +1,5 @@
 # Evaluation
 
-## Using Identical or Similar Tools
-
-## Using Self-Written Code
-
 ## Conclusion
 
 - run 0006: using original tools and settings as far as possible
@@ -36,7 +32,7 @@
 
 
 - results of the paper are mainly reproduced with both approaches
-- not reproduced are the subtype-specific kinase activities (mTOR in EMT, MEK in Metabolism) -> how was this reproduced/achieved in the first experiment?
+- not reproduced are the subtype-specific kinase activities (mTOR in EMT, MEK in Metabolism) -> in first analysis the open-source tool phosX was used
 - identification of missing parameter settings or unclear method description as most likely source of deviations
 - for both runs the results seem to be overly successful -> probably Claude has used results from previous runs to optimize the implementations
 - technical setup during the runs:
