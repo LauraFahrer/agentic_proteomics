@@ -6,11 +6,14 @@
 
 ## Conclusion
 
+- run 0006: using original tools and settings as far as possible
+- run 0007: using self-written code
+
 1. Subtype classification:
 
 | Analysis | Result 0006 | Result 0007 | Verdict |
 | --- | --- | --- | ---|
-| NMF Clustering | - (partially) reproduced<br>- AGS cellline in wrong cluster<br>- PP NMF ARI: 0.73, the other 1.0<br>- NMF parameter for most stable decomposition NOT reproduced | | |
+| NMF Clustering | - fully reproduced (ARI 1.0)<br>- NMF parameters missing (-> how was this reproduced then?) | - (partially) reproduced<br>- AGS cellline in wrong cluster<br>- PP NMF ARI: 0.73, the other 1.0<br>- NMF parameter for most stable decomposition NOT reproduced | - original tools more successful<br>- |
 
 
 
@@ -18,16 +21,21 @@
 
 | Analysis | Result 0006 | Result 0007 | Verdict |
 | --- | --- | --- | ---|
-| GO | - distribution on cellular components mostly reproduced |
-| GSEA | - same processes identified<br>- significance depend on variant of permutation method (undefined in paper)<br>- weaker significance for PP YP | | |
-| WGCNA | - parameters not reported in paper<br>- strong deviation of identified protein modules<br>- strongest modules associated with subtypes | | |
+| GO | | - distribution on cellular components mostly reproduced | |
+| GSEA | - same processes identified<br>- significance depend on variant of permutation method (undefined in paper)<br>- weaker significance for PP YP | - same results as in run 0006 | |
+| WGCNA | - parameters not reported in paper<br>- strong deviation of identified protein modules | - strong deviation of identified protein modules<br>- strongest modules associated with subtypes | - not reproduced<br>- could depend on unclear parameters | |
 
 
-3. Kinase-activity analsis:
-| PTM-SEA | - CDK4- and CDK6-signatures in EMT significantly higher<br>- confirmes paper findings | | |
+3. Kinase-activity analysis:
+
+| PTM-SEA | - not run (only as Github code available) | - CDK4- and CDK6-signatures in EMT significantly higher<br>- confirmes paper findings | |
 | Kinome clustering/differential kinases | - confirms EMT/Metabloite classification | | |
 | Outlier kinases | - mostly reproduced<br>- e.g. ERBB2 in N87 und FGFR2 in KatoIII | | |
 
+
+- results of the paper are mainly reproduced with both approaches
+- not reproduced are the subtype-specific kinase activities (mTOR in EMT, MEK in Metabolism) -> how was this reproduced/achieved in the first experiment?
+- identification of missing parameter settings or unclear method description as most likely source of deviations
 - for both runs the results seem to be overly successful -> probably Claude has used results from previous runs to optimize the implementations
 - technical setup during the runs:
     - prompt_0006 and prompt_0007 have been run in the same chat. No other analyses have been performed in this chat so far
