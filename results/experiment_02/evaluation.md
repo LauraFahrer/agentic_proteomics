@@ -31,8 +31,8 @@
 | Analysis | Result 0006 | Result 0007 | Verdict |
 | --- | --- | --- | ---|
 | PTM-SEA | - not run (only as Github code available) | - CDK4- and CDK6-signatures in EMT significantly higher<br>- confirmes paper findings | |
-| Kinome clustering/differential kinases | - confirms EMT/Metabloite classification | | |
-| Outlier kinases | - mostly reproduced<br>- e.g. ERBB2 in N87 und FGFR2 in KatoIII | | |
+| Kinome clustering/differential kinases | - confirms EMT/Metabolite classification<br>- ARI 0.81 vs exact split in paper<br>- differentially expressed kinases gives ARI 1.0 | |
+| Outlier kinases | - mostly reproduced, especially named examples<br>- e.g. ERBB2/CDK12 in N87, FGFR2 in KatoIII, CSNK1D S384 and CSNK1E S389 in MKN28 | |
 
 
 - results of the paper are mainly reproduced with both approaches
