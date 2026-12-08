@@ -1,0 +1,221 @@
+id	term	set_size	overlap	n_query	p	padj	module
+GO:0009636	response to toxic substance	103	9	54	4.56534796894454e-07	0.000220506306900021	lightcyan
+GO:0043436	oxoacid metabolic process	471	16	54	5.14118146822226e-06	0.000850905373587428	lightcyan
+GO:0006082	organic acid metabolic process	472	16	54	5.28512654402129e-06	0.000850905373587428	lightcyan
+GO:0097237	cellular response to toxic substance	62	6	54	2.47053480567149e-05	0.00238653662227866	lightcyan
+GO:1990748	cellular detoxification	62	6	54	2.47053480567149e-05	0.00238653662227866	lightcyan
+GO:0098754	detoxification	67	6	54	3.86518068308679e-05	0.00311147044988487	lightcyan
+GO:0019752	carboxylic acid metabolic process	458	14	54	7.59135475767185e-05	0.00465096525770052	lightcyan
+GO:0006690	icosanoid metabolic process	47	5	54	7.82061391741037e-05	0.00465096525770052	lightcyan
+GO:0098869	cellular oxidant detoxification	48	5	54	8.66639489012519e-05	0.00465096525770052	lightcyan
+GO:0033559	unsaturated fatty acid metabolic process	51	5	54	0.000116312854352006	0.00540002293386411	lightcyan
+GO:0071466	cellular response to xenobiotic stimulus	65	7	151	0.00170154471976437	0.735187108448672	yellow
+GO:0006081	cellular aldehyde metabolic process	36	5	151	0.00257037782753476	0.735187108448672	yellow
+GO:0006103	2-oxoglutarate metabolic process	11	3	151	0.00271152150710153	0.735187108448672	yellow
+GO:0002931	response to ischemia	23	4	151	0.00302546135164062	0.735187108448672	yellow
+GO:0035329	hippo signaling	13	3	151	0.00451715439018208	0.825364199580188	yellow
+GO:0006805	xenobiotic metabolic process	42	5	151	0.00509484073814931	0.825364199580188	yellow
+GO:0006099	tricarboxylic acid cycle	28	4	151	0.00630151252247735	0.873730333083539	yellow
+GO:0006664	glycolipid metabolic process	30	4	151	0.00809009567669943	0.873730333083539	yellow
+GO:1903509	liposaccharide metabolic process	30	4	151	0.00809009567669943	0.873730333083539	yellow
+GO:0006629	lipid metabolic process	494	22	151	0.0125924239041866	0.946713375717426	yellow
+GO:0007267	cell-cell signaling	424	40	230	3.81067026716633e-07	0.000677537173502173	blue
+GO:0034330	cell junction organization	272	28	230	4.99794340583755e-06	0.00444317168778958	blue
+GO:0016477	cell migration	473	39	230	1.5385298617661e-05	0.00715423074362475	blue
+GO:0034329	cell junction assembly	155	19	230	1.60950072972435e-05	0.00715423074362475	blue
+GO:0050808	synapse organization	149	18	230	3.30835778430576e-05	0.00950226980804536	blue
+GO:0007155	cell adhesion	454	37	230	3.40875932768032e-05	0.00950226980804536	blue
+GO:0016055	Wnt signaling pathway	137	17	230	3.88937142337088e-05	0.00950226980804536	blue
+GO:0198738	cell-cell signaling by wnt	138	17	230	4.27548697774819e-05	0.00950226980804536	blue
+GO:0099536	synaptic signaling	182	20	230	4.83398727269574e-05	0.00954981041205891	blue
+GO:0016049	cell growth	185	20	230	6.11229219513132e-05	0.0103461953212784	blue
+GO:0001732	formation of cytoplasmic translation initiation complex	15	8	146	9.79324108453669e-10	1.07040125053986e-06	green
+GO:0002183	cytoplasmic translational initiation	34	8	146	1.81384822906941e-06	0.000558743039826892	green
+GO:0070202	regulation of establishment of protein localization to chromosome	10	5	146	2.56328742862339e-06	0.000558743039826892	green
+GO:0070203	regulation of establishment of protein localization to telomere	10	5	146	2.56328742862339e-06	0.000558743039826892	green
+GO:1904851	positive regulation of establishment of protein localization to telomere	10	5	146	2.56328742862339e-06	0.000558743039826892	green
+GO:0007339	binding of sperm to zona pellucida	11	5	146	4.60081185584815e-06	0.000558743039826892	green
+GO:0070200	establishment of protein localization to telomere	11	5	146	4.60081185584815e-06	0.000558743039826892	green
+GO:1904869	regulation of protein localization to Cajal body	11	5	146	4.60081185584815e-06	0.000558743039826892	green
+GO:1904871	positive regulation of protein localization to Cajal body	11	5	146	4.60081185584815e-06	0.000558743039826892	green
+GO:0035036	sperm-egg recognition	12	5	146	7.72178760367943e-06	0.000649224142370893	green
+GO:0002181	cytoplasmic translation	137	59	239	2.1639438044854e-46	2.28728860134106e-43	turquoise
+GO:0042254	ribosome biogenesis	254	64	239	7.08584557105775e-34	3.74486938430402e-31	turquoise
+GO:0022613	ribonucleoprotein complex biogenesis	373	74	239	6.14909459443074e-32	2.16653099543776e-29	turquoise
+GO:0042274	ribosomal small subunit biogenesis	91	36	239	1.36002992577242e-26	3.26661013505166e-24	turquoise
+GO:0006412	translation	484	77	239	1.54522712159492e-26	3.26661013505166e-24	turquoise
+GO:0043043	peptide biosynthetic process	495	77	239	7.15017195370735e-26	1.25962195917811e-23	turquoise
+GO:0006364	rRNA processing	180	45	239	1.83962350146115e-23	2.77783148720634e-21	turquoise
+GO:0016072	rRNA metabolic process	201	46	239	3.11526080060641e-22	4.11603833280122e-20	turquoise
+GO:0034470	ncRNA processing	290	52	239	5.80721256557701e-20	6.82024853534989e-18	turquoise
+GO:0034660	ncRNA metabolic process	380	54	239	5.24680345524697e-16	5.54587125219605e-14	turquoise
+GO:0045103	intermediate filament-based process	28	5	81	4.25050406234143e-05	0.0143383670369651	magenta
+GO:0045104	intermediate filament cytoskeleton organization	28	5	81	4.25050406234143e-05	0.0143383670369651	magenta
+GO:0051928	positive regulation of calcium ion transport	28	5	81	4.25050406234143e-05	0.0143383670369651	magenta
+GO:0034330	cell junction organization	272	12	81	0.000477445512641907	0.10907582919218	magenta
+GO:0003407	neural retina development	12	3	81	0.000585390824490371	0.10907582919218	magenta
+GO:0048729	tissue morphogenesis	172	9	81	0.00077353851637524	0.10907582919218	magenta
+GO:0043270	positive regulation of monoatomic ion transport	52	5	81	0.000856643970504458	0.10907582919218	magenta
+GO:0051129	negative regulation of cellular component organization	300	12	81	0.00114067883877265	0.10907582919218	magenta
+GO:0045109	intermediate filament organization	15	3	81	0.0011733069425585	0.10907582919218	magenta
+GO:0050808	synapse organization	149	8	81	0.00130155988066194	0.10907582919218	magenta
+GO:0072091	regulation of stem cell proliferation	26	3	48	0.00134156724228539	0.3268294303002	grey60
+GO:0072089	stem cell proliferation	33	3	48	0.00269923332131484	0.3268294303002	grey60
+GO:0043405	regulation of MAP kinase activity	35	3	48	0.00319934878676477	0.3268294303002	grey60
+GO:0043280	positive regulation of cysteine-type endopeptidase activity involved in apoptotic process	48	3	48	0.00782132508322163	0.3268294303002	grey60
+GO:0090314	positive regulation of protein targeting to membrane	16	2	48	0.00801106952739962	0.3268294303002	grey60
+GO:0051336	regulation of hydrolase activity	278	7	48	0.00885403978525823	0.3268294303002	grey60
+GO:0043406	positive regulation of MAP kinase activity	18	2	48	0.0101033216181353	0.3268294303002	grey60
+GO:0090313	regulation of protein targeting to membrane	18	2	48	0.0101033216181353	0.3268294303002	grey60
+GO:1902476	chloride transmembrane transport	18	2	48	0.0101033216181353	0.3268294303002	grey60
+GO:2001056	positive regulation of cysteine-type endopeptidase activity	54	3	48	0.0108216343858512	0.3268294303002	grey60
+GO:0007276	gamete generation	187	7	60	0.00359245863129368	0.369541180595084	midnightblue
+GO:0000387	spliceosomal snRNP assembly	35	3	60	0.0060139130293602	0.369541180595084	midnightblue
+GO:0000212	meiotic spindle organization	13	2	60	0.00817630278312383	0.369541180595084	midnightblue
+GO:0048609	multicellular organismal reproductive process	219	7	60	0.00845570870044501	0.369541180595084	midnightblue
+GO:0050821	protein stabilization	122	5	60	0.009529328875394	0.369541180595084	midnightblue
+GO:0032504	multicellular organism reproduction	228	7	60	0.0104408658506542	0.369541180595084	midnightblue
+GO:0031647	regulation of protein stability	180	6	60	0.0120994902676331	0.369541180595084	midnightblue
+GO:0031398	positive regulation of protein ubiquitination	46	3	60	0.0128349060814414	0.369541180595084	midnightblue
+GO:0006413	translational initiation	89	4	60	0.014821816346227	0.369541180595084	midnightblue
+GO:0007143	female meiotic nuclear division	18	2	60	0.0154965914587739	0.369541180595084	midnightblue
+GO:0006805	xenobiotic metabolic process	42	5	78	0.000262994525902658	0.0632203912919581	purple
+GO:0033865	nucleoside bisphosphate metabolic process	72	6	78	0.00045482295893495	0.0632203912919581	purple
+GO:0033875	ribonucleoside bisphosphate metabolic process	72	6	78	0.00045482295893495	0.0632203912919581	purple
+GO:0034032	purine nucleoside bisphosphate metabolic process	72	6	78	0.00045482295893495	0.0632203912919581	purple
+GO:0048308	organelle inheritance	14	3	78	0.000849506165047545	0.0649448286232907	purple
+GO:0048313	Golgi inheritance	14	3	78	0.000849506165047545	0.0649448286232907	purple
+GO:0006790	sulfur compound metabolic process	147	8	78	0.000928931049945895	0.0649448286232907	purple
+GO:0006584	catecholamine metabolic process	15	3	78	0.00105126521152809	0.0649448286232907	purple
+GO:0009712	catechol-containing compound metabolic process	15	3	78	0.00105126521152809	0.0649448286232907	purple
+GO:0043436	oxoacid metabolic process	471	15	78	0.00183850651001754	0.0921986586681973	purple
+GO:0006123	mitochondrial electron transport, cytochrome c to oxygen	12	6	97	1.97511346497073e-08	1.4438079428936e-05	black
+GO:0019646	aerobic electron transport chain	61	6	97	0.000598062095185535	0.155170559306207	black
+GO:0006896	Golgi to vacuole transport	12	3	97	0.000992142307573368	0.155170559306207	black
+GO:0042773	ATP synthesis coupled electron transport	68	6	97	0.00106949177014821	0.155170559306207	black
+GO:0042775	mitochondrial ATP synthesis coupled electron transport	68	6	97	0.00106949177014821	0.155170559306207	black
+GO:0089718	amino acid import across plasma membrane	13	3	97	0.00127362976174725	0.155170559306207	black
+GO:0015804	neutral amino acid transport	16	3	97	0.00240141578950484	0.250776420304005	black
+GO:0022904	respiratory electron transport chain	82	6	97	0.00281702856580766	0.257405985200675	black
+GO:1902475	L-alpha-amino acid transmembrane transport	18	3	97	0.00341238653977057	0.277161617841365	black
+GO:0006413	translational initiation	89	6	97	0.00424291260952137	0.310156911756012	black
+GO:0034389	lipid droplet organization	15	2	31	0.00298287730276663	0.358213231573635	darkgreen
+GO:0051865	protein autoubiquitination	20	2	31	0.00530535986744195	0.358213231573635	darkgreen
+GO:0045595	regulation of cell differentiation	425	7	31	0.00736943179531211	0.358213231573635	darkgreen
+GO:0045667	regulation of osteoblast differentiation	30	2	31	0.0117358842464152	0.358213231573635	darkgreen
+GO:1901880	negative regulation of protein depolymerization	40	2	31	0.0203345151734241	0.358213231573635	darkgreen
+GO:0090263	positive regulation of canonical Wnt signaling pathway	42	2	31	0.0222931098385468	0.358213231573635	darkgreen
+GO:0043242	negative regulation of protein-containing complex disassembly	43	2	31	0.023300761871793	0.358213231573635	darkgreen
+GO:1904377	positive regulation of protein localization to cell periphery	43	2	31	0.023300761871793	0.358213231573635	darkgreen
+GO:0017015	regulation of transforming growth factor beta receptor signaling pathway	46	2	31	0.0264344469621623	0.358213231573635	darkgreen
+GO:1903844	regulation of cellular response to transforming growth factor beta stimulus	46	2	31	0.0264344469621623	0.358213231573635	darkgreen
+GO:0045039	protein insertion into mitochondrial inner membrane	10	4	94	1.45272688750157e-05	0.0119765315078824	pink
+GO:1902459	positive regulation of stem cell population maintenance	22	5	94	2.52669441094564e-05	0.0119765315078824	pink
+GO:0007007	inner mitochondrial membrane organization	28	5	94	8.70689615299824e-05	0.0275137918434744	pink
+GO:2000036	regulation of stem cell population maintenance	30	5	94	0.000122941233016828	0.0291370722249882	pink
+GO:2000819	regulation of nucleotide-excision repair	18	4	94	0.000190909306141495	0.0361964044444274	pink
+GO:0045023	G0 to G1 transition	20	4	94	0.000294583400324299	0.0398407808534005	pink
+GO:0070316	regulation of G0 to G1 transition	20	4	94	0.000294583400324299	0.0398407808534005	pink
+GO:0006302	double-strand break repair	132	9	94	0.000336209121125742	0.0398407808534005	pink
+GO:2000781	positive regulation of double-strand break repair	42	5	94	0.000625969484211407	0.0613627892960954	pink
+GO:0051281	positive regulation of release of sequestered calcium ion into cytosol	11	3	94	0.000687310862104784	0.0613627892960954	pink
+GO:0030574	collagen catabolic process	11	4	166	0.000209550316621519	0.116631758829953	brown
+GO:0150076	neuroinflammatory response	12	4	166	0.000307083125025116	0.116631758829953	brown
+GO:0051156	glucose 6-phosphate metabolic process	22	5	166	0.000378353024620776	0.116631758829953	brown
+GO:0042310	vasoconstriction	14	4	166	0.000592740859006902	0.116631758829953	brown
+GO:0044283	small molecule biosynthetic process	262	18	166	0.000687996100309394	0.116631758829953	brown
+GO:0032963	collagen metabolic process	26	5	166	0.000858487985635123	0.116631758829953	brown
+GO:0035150	regulation of tube size	26	5	166	0.000858487985635123	0.116631758829953	brown
+GO:0035296	regulation of tube diameter	26	5	166	0.000858487985635123	0.116631758829953	brown
+GO:0045913	positive regulation of carbohydrate metabolic process	26	5	166	0.000858487985635123	0.116631758829953	brown
+GO:0097746	blood vessel diameter maintenance	26	5	166	0.000858487985635123	0.116631758829953	brown
+GO:0060155	platelet dense granule organization	12	5	120	2.93251941364804e-06	0.00154690399069934	red
+GO:1903232	melanosome assembly	12	5	120	2.93251941364804e-06	0.00154690399069934	red
+GO:0032438	melanosome organization	17	5	120	2.10202011123646e-05	0.00554407804338616	red
+GO:0048753	pigment granule organization	17	5	120	2.10202011123646e-05	0.00554407804338616	red
+GO:0033363	secretory granule organization	21	5	120	6.45262633894232e-05	0.0136150415751683	red
+GO:0098930	axonal transport	36	6	120	9.88156363798384e-05	0.0173750827301216	red
+GO:0008360	regulation of cell shape	57	7	120	0.00019048190957826	0.0287083449435806	red
+GO:0008089	anterograde axonal transport	27	5	120	0.000230927087604279	0.0304535096778143	red
+GO:0008088	axo-dendritic transport	45	6	120	0.000353024500264614	0.0408496678862504	red
+GO:0033059	cellular pigmentation	30	5	120	0.000387200643471568	0.0408496678862504	red
+GO:1903311	regulation of mRNA metabolic process	182	10	44	9.83788314627969e-07	0.000207579334386502	royalblue
+GO:0002181	cytoplasmic translation	137	8	44	8.87332292214978e-06	0.000936135568286801	royalblue
+GO:0048024	regulation of mRNA splicing, via spliceosome	76	6	44	2.41135118554443e-05	0.00169598366716625	royalblue
+GO:0016071	mRNA metabolic process	464	13	44	3.51462275997721e-05	0.00185396350588798	royalblue
+GO:0006412	translation	484	13	44	5.48713071213973e-05	0.00229408391937295	royalblue
+GO:0043043	peptide biosynthetic process	495	13	44	6.94109369308271e-05	0.00229408391937295	royalblue
+GO:0050684	regulation of mRNA processing	93	6	44	7.61070494578705e-05	0.00229408391937295	royalblue
+GO:0006397	mRNA processing	342	10	44	0.000244019883696187	0.00641165093922156	royalblue
+GO:0043484	regulation of RNA splicing	120	6	44	0.000311347627131116	0.00641165093922156	royalblue
+GO:0000377	RNA splicing, via transesterification reactions with bulged adenosine as nucleophile	228	8	44	0.000334256684035247	0.00641165093922156	royalblue
+GO:0071816	tail-anchored membrane protein insertion into ER membrane	12	4	47	2.06042575944632e-06	0.00105699841459596	lightgreen
+GO:0045048	protein insertion into ER membrane	21	4	47	2.35681353497766e-05	0.0060452267172177	lightgreen
+GO:0034976	response to endoplasmic reticulum stress	139	7	47	0.000137606321165292	0.0192153780404271	lightgreen
+GO:1902236	negative regulation of endoplasmic reticulum stress-induced intrinsic apoptotic signaling pathway	13	3	47	0.000149827509087151	0.0192153780404271	lightgreen
+GO:0034308	primary alcohol metabolic process	39	4	47	0.000289933482458319	0.0277794369467818	lightgreen
+GO:0062012	regulation of small molecule metabolic process	113	6	47	0.000324905695283998	0.0277794369467818	lightgreen
+GO:1902235	regulation of endoplasmic reticulum stress-induced intrinsic apoptotic signaling pathway	18	3	47	0.000415052495668382	0.0304174186111258	lightgreen
+GO:0042180	cellular ketone metabolic process	81	5	47	0.000534979257716069	0.0343055449010429	lightgreen
+GO:0051205	protein insertion into membrane	50	4	47	0.000758766222190326	0.0432496746648486	lightgreen
+GO:1903573	negative regulation of response to endoplasmic reticulum stress	25	3	47	0.00112261695537995	0.0575902498109914	lightgreen
+GO:0006122	mitochondrial electron transport, ubiquinol to cytochrome c	11	8	66	3.88938683762934e-14	2.06137502394355e-11	salmon
+GO:0019646	aerobic electron transport chain	61	10	66	1.44990537615804e-09	3.84224924681881e-07	salmon
+GO:0006487	protein N-linked glycosylation	34	8	66	3.45751949182848e-09	4.64629602530895e-07	salmon
+GO:0042773	ATP synthesis coupled electron transport	68	10	66	4.38329813708392e-09	4.64629602530895e-07	salmon
+GO:0042775	mitochondrial ATP synthesis coupled electron transport	68	10	66	4.38329813708392e-09	4.64629602530895e-07	salmon
+GO:0018279	protein N-linked glycosylation via asparagine	15	6	66	9.84782256823589e-09	8.69890993527503e-07	salmon
+GO:0006486	protein glycosylation	60	9	66	2.32168350991135e-08	1.53811532531627e-06	salmon
+GO:0043413	macromolecule glycosylation	60	9	66	2.32168350991135e-08	1.53811532531627e-06	salmon
+GO:0022904	respiratory electron transport chain	82	10	66	2.8350960394566e-08	1.66955655656889e-06	salmon
+GO:0070085	glycosylation	68	9	66	7.186866579834e-08	3.80903928731202e-06	salmon
+GO:0051057	positive regulation of small GTPase mediated signal transduction	14	3	69	0.000592909389895823	0.137471759143141	tan
+GO:0051560	mitochondrial calcium ion homeostasis	14	3	69	0.000592909389895823	0.137471759143141	tan
+GO:0030029	actin filament-based process	354	12	69	0.00112849058920154	0.137471759143141	tan
+GO:0086002	cardiac muscle cell action potential involved in contraction	18	3	69	0.00128298276229149	0.137471759143141	tan
+GO:1901880	negative regulation of protein depolymerization	40	4	69	0.00138580402362037	0.137471759143141	tan
+GO:0043242	negative regulation of protein-containing complex disassembly	43	4	69	0.00182010946411497	0.144300568041723	tan
+GO:0086065	cell communication involved in cardiac conduction	21	3	69	0.00203649995220173	0.144300568041723	tan
+GO:1901879	regulation of protein depolymerization	49	4	69	0.00295629845883442	0.151027243037625	tan
+GO:0022411	cellular component disassembly	246	9	69	0.00298278757033943	0.151027243037625	tan
+GO:0051693	actin filament capping	25	3	69	0.00339982162344516	0.151027243037625	tan
+GO:0019886	antigen processing and presentation of exogenous peptide antigen via MHC class II	13	4	43	2.05715839382589e-06	0.000476372448402406	darkred
+GO:0048002	antigen processing and presentation of peptide antigen	30	5	43	2.60953716465531e-06	0.000476372448402406	darkred
+GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	14	4	43	2.86396261564573e-06	0.000476372448402406	darkred
+GO:0019883	antigen processing and presentation of endogenous antigen	15	4	43	3.88362878760184e-06	0.000484482691253329	darkred
+GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	16	4	43	5.14930312873286e-06	0.00051390045224754	darkred
+GO:0002478	antigen processing and presentation of exogenous peptide antigen	17	4	43	6.69616669123858e-06	0.000556897863154675	darkred
+GO:0019884	antigen processing and presentation of exogenous antigen	20	4	43	1.34048230718218e-05	0.000955572387548438	darkred
+GO:0002711	positive regulation of T cell mediated immunity	22	4	43	2.00137321190917e-05	0.00116713971385725	darkred
+GO:0002699	positive regulation of immune effector process	76	6	43	2.10506160815937e-05	0.00116713971385725	darkred
+GO:0019882	antigen processing and presentation	50	5	43	3.46331628912358e-05	0.00172819482827267	darkred
+GO:0050852	T cell receptor signaling pathway	48	4	62	0.0018474360038259	0.227041291653544	cyan
+GO:0016447	somatic recombination of immunoglobulin gene segments	25	3	62	0.00250521621930072	0.227041291653544	cyan
+GO:0016445	somatic diversification of immunoglobulins	27	3	62	0.00313621254592743	0.227041291653544	cyan
+GO:0050851	antigen receptor-mediated signaling pathway	56	4	62	0.00326460231120867	0.227041291653544	cyan
+GO:0002562	somatic diversification of immune receptors via germline recombination within a single locus	29	3	62	0.00385670304949867	0.227041291653544	cyan
+GO:0016444	somatic cell DNA recombination	29	3	62	0.00385670304949867	0.227041291653544	cyan
+GO:0002200	somatic diversification of immune receptors	32	3	62	0.0051131949850721	0.227041291653544	cyan
+GO:0051095	regulation of helicase activity	10	2	62	0.00513501601711178	0.227041291653544	cyan
+GO:0009746	response to hexose	65	4	62	0.00558820694957936	0.227041291653544	cyan
+GO:0009749	response to glucose	65	4	62	0.00558820694957936	0.227041291653544	cyan
+GO:0042776	proton motive force-driven mitochondrial ATP synthesis	50	11	45	7.3017133655141e-14	1.05998012398819e-11	lightyellow
+GO:0015986	proton motive force-driven ATP synthesis	51	11	45	9.25746833177459e-14	1.05998012398819e-11	lightyellow
+GO:1902600	proton transmembrane transport	60	11	45	6.33233521007012e-13	4.83368254368686e-11	lightyellow
+GO:0006754	ATP biosynthetic process	62	11	45	9.28652766337069e-13	5.31653708727972e-11	lightyellow
+GO:0009206	purine ribonucleoside triphosphate biosynthetic process	68	11	45	2.70790456932279e-12	1.22261705647742e-10	lightyellow
+GO:0009145	purine nucleoside triphosphate biosynthetic process	69	11	45	3.20336346675306e-12	1.22261705647742e-10	lightyellow
+GO:0009201	ribonucleoside triphosphate biosynthetic process	72	11	45	5.21933859711835e-12	1.70746934105729e-10	lightyellow
+GO:0009142	nucleoside triphosphate biosynthetic process	78	11	45	1.29862756083072e-11	3.71732139287793e-10	lightyellow
+GO:0046034	ATP metabolic process	80	11	45	1.729580626306e-11	4.40082181582306e-10	lightyellow
+GO:0009205	purine ribonucleoside triphosphate metabolic process	94	11	45	1.05302071406079e-10	2.4114174351992e-09	lightyellow
+GO:0031175	neuron projection development	313	19	71	5.68819872050944e-09	4.82928071371252e-06	greenyellow
+GO:0030182	neuron differentiation	407	21	71	1.37706911834662e-08	5.69801428915157e-06	greenyellow
+GO:0010975	regulation of neuron projection development	146	13	71	2.41127345691193e-08	5.69801428915157e-06	greenyellow
+GO:0048666	neuron development	348	19	71	3.25693242400282e-08	5.69801428915157e-06	greenyellow
+GO:0048699	generation of neurons	428	21	71	3.35572101834604e-08	5.69801428915157e-06	greenyellow
+GO:0120035	regulation of plasma membrane bounded cell projection organization	222	14	71	5.1327978912185e-07	7.19911516717453e-05	greenyellow
+GO:0031344	regulation of cell projection organization	225	14	71	6.04848157974809e-07	7.19911516717453e-05	greenyellow
+GO:0120036	plasma membrane bounded cell projection organization	465	20	71	6.78361853208437e-07	7.19911516717453e-05	greenyellow
+GO:0030030	cell projection organization	477	20	71	1.01989392937703e-06	9.62099940045665e-05	greenyellow
+GO:0097435	supramolecular fiber organization	363	17	71	1.78853291010155e-06	0.000151846444067621	greenyellow

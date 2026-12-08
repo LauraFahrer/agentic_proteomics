@@ -1,0 +1,301 @@
+{
+ "WP_quantms": {
+  "paper_setting": {
+   "mad_top_fraction": 0.1,
+   "k": 3,
+   "n_features": 556,
+   "cophenetic": 0.8784701596600156,
+   "mean_silhouette": 0.3532983358977286,
+   "ARI_vs_published": 0.6270733012306046,
+   "sample_agreement_after_relabel": 0.7857142857142857
+  },
+  "best_cophenetic_setting": {
+   "dataset": "WP_quantms",
+   "mad_top_fraction": 0.1,
+   "n_features": 556.0,
+   "k": 4.0,
+   "cophenetic": 0.9310635387751064,
+   "mean_silhouette": 0.3931396676613086,
+   "ARI_vs_published": 0.9541899441340782
+  },
+  "cluster_by_line": {
+   "AGS": {
+    "2": 3
+   },
+   "AZ521": {
+    "2": 3
+   },
+   "KatoIII": {
+    "3": 3
+   },
+   "MKN28": {
+    "1": 3
+   },
+   "N87": {
+    "1": 3
+   },
+   "NCC24": {
+    "3": 3
+   },
+   "Ocum1": {
+    "3": 3
+   },
+   "SNU1750": {
+    "2": 3
+   },
+   "SNU601": {
+    "3": 3
+   },
+   "SNU719": {
+    "3": 3
+   },
+   "TMK1": {
+    "3": 3
+   },
+   "YCC3": {
+    "3": 3
+   },
+   "YCCEL1": {
+    "3": 3
+   },
+   "eAGS": {
+    "2": 3
+   }
+  }
+ },
+ "WP_published": {
+  "paper_setting": {
+   "mad_top_fraction": 0.1,
+   "k": 3,
+   "n_features": 568,
+   "cophenetic": 0.9692342012168494,
+   "mean_silhouette": 0.5871571246541187,
+   "ARI_vs_published": 1.0,
+   "sample_agreement_after_relabel": 1.0
+  },
+  "best_cophenetic_setting": {
+   "dataset": "WP_published",
+   "mad_top_fraction": 0.1,
+   "n_features": 568.0,
+   "k": 3.0,
+   "cophenetic": 0.9692342012168494,
+   "mean_silhouette": 0.5871571246541187,
+   "ARI_vs_published": 1.0
+  },
+  "cluster_by_line": {
+   "AGS": {
+    "1": 3
+   },
+   "AZ521": {
+    "2": 3
+   },
+   "KatoIII": {
+    "3": 3
+   },
+   "MKN28": {
+    "1": 3
+   },
+   "N87": {
+    "1": 3
+   },
+   "NCC24": {
+    "3": 3
+   },
+   "Ocum1": {
+    "3": 3
+   },
+   "SNU1750": {
+    "2": 3
+   },
+   "SNU601": {
+    "3": 3
+   },
+   "SNU719": {
+    "3": 3
+   },
+   "TMK1": {
+    "2": 3
+   },
+   "YCC3": {
+    "3": 3
+   },
+   "YCCEL1": {
+    "3": 3
+   },
+   "eAGS": {
+    "1": 3
+   }
+  }
+ },
+ "PP_published": {
+  "paper_setting": {
+   "mad_top_fraction": 0.2,
+   "k": 2,
+   "n_features": 1690,
+   "cophenetic": 0.9467610152504063,
+   "mean_silhouette": 0.712839898063512,
+   "ARI_vs_published": 1.0,
+   "sample_agreement_after_relabel": 1.0
+  },
+  "best_cophenetic_setting": {
+   "dataset": "PP_published",
+   "mad_top_fraction": 0.1,
+   "n_features": 845.0,
+   "k": 2.0,
+   "cophenetic": 0.9583558011689857,
+   "mean_silhouette": 0.7618348924637827,
+   "ARI_vs_published": 1.0
+  },
+  "cluster_by_line": {
+   "AGS": {
+    "1": 3
+   },
+   "AZ521": {
+    "1": 3
+   },
+   "KatoIII": {
+    "2": 3
+   },
+   "MKN28": {
+    "1": 3
+   },
+   "N87": {
+    "1": 3
+   },
+   "NCC24": {
+    "2": 3
+   },
+   "Ocum1": {
+    "2": 3
+   },
+   "SNU1750": {
+    "1": 3
+   },
+   "SNU601": {
+    "2": 3
+   },
+   "SNU719": {
+    "2": 3
+   },
+   "TMK1": {
+    "1": 3
+   },
+   "YCC3": {
+    "2": 3
+   },
+   "YCCEL1": {
+    "2": 3
+   },
+   "eAGS": {
+    "1": 3
+   }
+  }
+ },
+ "YP_published": {
+  "paper_setting": {
+   "mad_top_fraction": 1.0,
+   "k": 3,
+   "n_features": 4780,
+   "cophenetic": 0.885699498823062,
+   "mean_silhouette": 0.34175618763662463,
+   "ARI_vs_published": 0.749676409500015,
+   "sample_agreement_after_relabel": 0.9285714285714286
+  },
+  "best_cophenetic_setting": {
+   "dataset": "YP_published",
+   "mad_top_fraction": 0.2,
+   "n_features": 956.0,
+   "k": 2.0,
+   "cophenetic": 0.9222236925072795,
+   "mean_silhouette": 0.5686683475133105,
+   "ARI_vs_published": 0.6227544910179641
+  },
+  "cluster_by_line": {
+   "AGS": {
+    "1": 2
+   },
+   "AZ521": {
+    "1": 2
+   },
+   "KatoIII": {
+    "2": 2
+   },
+   "MKN28": {
+    "1": 2
+   },
+   "N87": {
+    "2": 2
+   },
+   "NCC24": {
+    "3": 2
+   },
+   "Ocum1": {
+    "1": 1,
+    "3": 1
+   },
+   "SNU1750": {
+    "1": 2
+   },
+   "SNU601": {
+    "3": 2
+   },
+   "SNU719": {
+    "3": 2
+   },
+   "TMK1": {
+    "1": 2
+   },
+   "YCC3": {
+    "1": 2
+   },
+   "YCCEL1": {
+    "3": 2
+   },
+   "eAGS": {
+    "3": 2
+   }
+  }
+ },
+ "integrative": {
+  "WP_quantms": {
+   "agreement": 1.0,
+   "ARI": 1.0,
+   "cluster_by_line": {
+    "AGS": "EMT",
+    "AZ521": "EMT",
+    "KatoIII": "Metabolism",
+    "MKN28": "EMT",
+    "N87": "EMT",
+    "NCC24": "Metabolism",
+    "Ocum1": "Metabolism",
+    "SNU1750": "EMT",
+    "SNU601": "Metabolism",
+    "SNU719": "Metabolism",
+    "TMK1": "EMT",
+    "YCC3": "Metabolism",
+    "YCCEL1": "Metabolism",
+    "eAGS": "EMT"
+   }
+  },
+  "WP_published": {
+   "agreement": 1.0,
+   "ARI": 1.0,
+   "cluster_by_line": {
+    "AGS": "EMT",
+    "AZ521": "EMT",
+    "KatoIII": "Metabolism",
+    "MKN28": "EMT",
+    "N87": "EMT",
+    "NCC24": "Metabolism",
+    "Ocum1": "Metabolism",
+    "SNU1750": "EMT",
+    "SNU601": "Metabolism",
+    "SNU719": "Metabolism",
+    "TMK1": "EMT",
+    "YCC3": "Metabolism",
+    "YCCEL1": "Metabolism",
+    "eAGS": "EMT"
+   }
+  }
+ }
+}

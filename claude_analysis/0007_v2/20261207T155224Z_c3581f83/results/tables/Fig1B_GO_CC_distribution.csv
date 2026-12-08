@@ -1,0 +1,15 @@
+compartment,GO_term,WP_quantms,WP_published_matrix,phosphoproteins_PP+YP,paper_WP,paper_phospho
+Nucleus,"GO_NUCLEUS (QuickGO, incl. descendants)",2953,2819,2197,2307,2206
+Nucleolus,"GO_NUCLEOLUS (QuickGO, incl. descendants)",561,507,369,493,464
+Mitochondrion,"GO_MITOCHONDRION (QuickGO, incl. descendants)",983,963,363,757,476
+Peroxisome,"GO_PEROXISOME (QuickGO, incl. descendants)",66,78,31,88,64
+Lysosome,"GO_LYSOSOME (QuickGO, incl. descendants)",363,373,208,229,80
+Extracellular exosome,"GO_EXTRACELLULAR_EXOSOME (QuickGO, incl. descendants)",1072,1232,698,1523,1172
+Centrosome,"GO_CENTROSOME (QuickGO, incl. descendants)",252,247,235,172,231
+Cytoskeleton,"GO_CYTOSKELETON (QuickGO, incl. descendants)",849,917,809,434,512
+Membrane,"GO_MEMBRANE (QuickGO, incl. descendants)",2774,2900,1968,1785,1627
+Cytosol,"GO_CYTOSOL (QuickGO, incl. descendants)",2576,2575,1850,1786,1768
+Golgi apparatus,"GO_GOLGI_APPARATUS (QuickGO, incl. descendants)",546,561,356,581,350
+Endoplasmic reticulum,"GO_ENDOPLASMIC_RETICULUM (QuickGO, incl. descendants)",807,867,411,751,15
+Ribosomes,"GO_RIBOSOME (QuickGO, incl. descendants)",200,195,92,138,99
+Extracellular matrix,"GO_EXTRACELLULAR_MATRIX (QuickGO, incl. descendants)",68,135,45,129,100

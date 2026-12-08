@@ -1,0 +1,121 @@
+dataset	cluster	theme	n_sets_FDR<0.25	best_FDR	example
+PP_published	2	EMT / ECM / migration	0		
+PP_published	2	cell cycle / proliferation	0		
+PP_published	2	oxidative phosphorylation / TCA	0		
+PP_published	2	fatty acid / lipid metabolism	0		
+PP_published	2	xenobiotic / bile acid / drug metabolism	0		
+PP_published	2	glycolysis	0		
+PP_published	2	immune / interferon / complement / antigen	1	0.1720475293435733	R-HSA-877300; Interferon gamma signaling
+PP_published	2	WNT	0		
+PP_published	2	TGF-beta	0		
+PP_published	2	hypoxia	0		
+PP_published	2	apoptosis	0		
+PP_published	2	cell-cell junction	0		
+WP_published	1	EMT / ECM / migration	0		
+WP_published	1	cell cycle / proliferation	12	4.169655119198218e-05	R-HSA-9648025; EML4 and NUDC in mitotic spindle formation | R-HSA-68877; Mitotic Prometaphase
+WP_published	1	oxidative phosphorylation / TCA	0		
+WP_published	1	fatty acid / lipid metabolism	0		
+WP_published	1	xenobiotic / bile acid / drug metabolism	0		
+WP_published	1	glycolysis	0		
+WP_published	1	immune / interferon / complement / antigen	6	0.0040797758866288	R-HSA-9705671; SARS-CoV-2 activates/modulates innate and adaptive immune responses | R-HSA-983168; Antigen processing: Ubiquitination & Proteasome degradation
+WP_published	1	WNT	0		
+WP_published	1	TGF-beta	0		
+WP_published	1	hypoxia	0		
+WP_published	1	apoptosis	0		
+WP_published	1	cell-cell junction	0		
+WP_published	2	EMT / ECM / migration	1	0.0405359632515886	R-HSA-1650814; Collagen biosynthesis and modifying enzymes
+WP_published	2	cell cycle / proliferation	8	0.0	R-HSA-8854050; FBXL7 down-regulates AURKA during mitotic entry and in early mitosis | R-HSA-8852276; The role of GTSE1 in G2/M progression after G2 checkpoint
+WP_published	2	oxidative phosphorylation / TCA	0		
+WP_published	2	fatty acid / lipid metabolism	0		
+WP_published	2	xenobiotic / bile acid / drug metabolism	0		
+WP_published	2	glycolysis	0		
+WP_published	2	immune / interferon / complement / antigen	5	0.000456860241565	R-HSA-1236978; Cross-presentation of soluble exogenous antigens (endosomes) | R-HSA-983168; Antigen processing: Ubiquitination & Proteasome degradation
+WP_published	2	WNT	0		
+WP_published	2	TGF-beta	0		
+WP_published	2	hypoxia	1	0.0	R-HSA-1234176; Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha
+WP_published	2	apoptosis	0		
+WP_published	2	cell-cell junction	0		
+WP_published	3	EMT / ECM / migration	1	0.1509540423857789	R-HSA-2022090; Assembly of collagen fibrils and other multimeric structures
+WP_published	3	cell cycle / proliferation	0		
+WP_published	3	oxidative phosphorylation / TCA	2	0.0	R-HSA-611105; Respiratory electron transport | R-HSA-71403; Citric acid cycle (TCA cycle)
+WP_published	3	fatty acid / lipid metabolism	1	0.0067960637339655	R-HSA-9033241; Peroxisomal protein import
+WP_published	3	xenobiotic / bile acid / drug metabolism	0		
+WP_published	3	glycolysis	0		
+WP_published	3	immune / interferon / complement / antigen	3	0.0634948845873485	R-HSA-983170; Antigen Presentation: Folding, assembly and peptide loading of class I MHC | R-HSA-877300; Interferon gamma signaling
+WP_published	3	WNT	0		
+WP_published	3	TGF-beta	0		
+WP_published	3	hypoxia	0		
+WP_published	3	apoptosis	0		
+WP_published	3	cell-cell junction	0		
+WP_quantms	1	EMT / ECM / migration	0		
+WP_quantms	1	cell cycle / proliferation	13	0.0	R-HSA-9648025; EML4 and NUDC in mitotic spindle formation | R-HSA-68877; Mitotic Prometaphase
+WP_quantms	1	oxidative phosphorylation / TCA	0		
+WP_quantms	1	fatty acid / lipid metabolism	0		
+WP_quantms	1	xenobiotic / bile acid / drug metabolism	0		
+WP_quantms	1	glycolysis	0		
+WP_quantms	1	immune / interferon / complement / antigen	9	0.0003597852951403	R-HSA-9705671; SARS-CoV-2 activates/modulates innate and adaptive immune responses | R-HSA-909733; Interferon alpha/beta signaling
+WP_quantms	1	WNT	0		
+WP_quantms	1	TGF-beta	0		
+WP_quantms	1	hypoxia	0		
+WP_quantms	1	apoptosis	0		
+WP_quantms	1	cell-cell junction	0		
+WP_quantms	2	EMT / ECM / migration	1	0.0092786570410477	R-HSA-1650814; Collagen biosynthesis and modifying enzymes
+WP_quantms	2	cell cycle / proliferation	4	0.0	R-HSA-8854050; FBXL7 down-regulates AURKA during mitotic entry and in early mitosis | R-HSA-8852276; The role of GTSE1 in G2/M progression after G2 checkpoint
+WP_quantms	2	oxidative phosphorylation / TCA	0		
+WP_quantms	2	fatty acid / lipid metabolism	0		
+WP_quantms	2	xenobiotic / bile acid / drug metabolism	0		
+WP_quantms	2	glycolysis	0		
+WP_quantms	2	immune / interferon / complement / antigen	3	0.0079300909225675	R-HSA-1236978; Cross-presentation of soluble exogenous antigens (endosomes) | R-HSA-983168; Antigen processing: Ubiquitination & Proteasome degradation
+WP_quantms	2	WNT	0		
+WP_quantms	2	TGF-beta	0		
+WP_quantms	2	hypoxia	1	0.0	R-HSA-1234176; Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha
+WP_quantms	2	apoptosis	0		
+WP_quantms	2	cell-cell junction	0		
+WP_quantms	3	EMT / ECM / migration	2	0.0671604918458907	R-HSA-2022090; Assembly of collagen fibrils and other multimeric structures | R-HSA-1474228; Degradation of the extracellular matrix
+WP_quantms	3	cell cycle / proliferation	0		
+WP_quantms	3	oxidative phosphorylation / TCA	2	0.0	R-HSA-611105; Respiratory electron transport | R-HSA-71403; Citric acid cycle (TCA cycle)
+WP_quantms	3	fatty acid / lipid metabolism	1	0.0031561499017823	R-HSA-9033241; Peroxisomal protein import
+WP_quantms	3	xenobiotic / bile acid / drug metabolism	0		
+WP_quantms	3	glycolysis	0		
+WP_quantms	3	immune / interferon / complement / antigen	4	0.1328506440981522	R-HSA-983695; Antigen activates B Cell Receptor (BCR) leading to generation of second messengers | R-HSA-983170; Antigen Presentation: Folding, assembly and peptide loading of class I MHC
+WP_quantms	3	WNT	0		
+WP_quantms	3	TGF-beta	0		
+WP_quantms	3	hypoxia	0		
+WP_quantms	3	apoptosis	0		
+WP_quantms	3	cell-cell junction	0		
+YP_published	1	EMT / ECM / migration	0		
+YP_published	1	cell cycle / proliferation	7	0.0092151046043461	R-HSA-8852276; The role of GTSE1 in G2/M progression after G2 checkpoint | R-HSA-69481; G2/M Checkpoints
+YP_published	1	oxidative phosphorylation / TCA	0		
+YP_published	1	fatty acid / lipid metabolism	0		
+YP_published	1	xenobiotic / bile acid / drug metabolism	0		
+YP_published	1	glycolysis	0		
+YP_published	1	immune / interferon / complement / antigen	3	0.044976785927894	R-HSA-1236978; Cross-presentation of soluble exogenous antigens (endosomes) | R-HSA-9979719; Processing of antigen in germinal center B cells
+YP_published	1	WNT	0		
+YP_published	1	TGF-beta	0		
+YP_published	1	hypoxia	1	0.0436309958641727	R-HSA-1234176; Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha
+YP_published	1	apoptosis	0		
+YP_published	1	cell-cell junction	0		
+YP_published	2	EMT / ECM / migration	0		
+YP_published	2	cell cycle / proliferation	0		
+YP_published	2	oxidative phosphorylation / TCA	0		
+YP_published	2	fatty acid / lipid metabolism	0		
+YP_published	2	xenobiotic / bile acid / drug metabolism	0		
+YP_published	2	glycolysis	0		
+YP_published	2	immune / interferon / complement / antigen	0		
+YP_published	2	WNT	0		
+YP_published	2	TGF-beta	0		
+YP_published	2	hypoxia	0		
+YP_published	2	apoptosis	0		
+YP_published	2	cell-cell junction	0		
+YP_published	3	EMT / ECM / migration	0		
+YP_published	3	cell cycle / proliferation	0		
+YP_published	3	oxidative phosphorylation / TCA	0		
+YP_published	3	fatty acid / lipid metabolism	0		
+YP_published	3	xenobiotic / bile acid / drug metabolism	0		
+YP_published	3	glycolysis	0		
+YP_published	3	immune / interferon / complement / antigen	0		
+YP_published	3	WNT	0		
+YP_published	3	TGF-beta	0		
+YP_published	3	hypoxia	0		
+YP_published	3	apoptosis	0		
+YP_published	3	cell-cell junction	0		

@@ -1,0 +1,12 @@
+{
+ "prompt_id": "0007",
+ "prompt_version": 2,
+ "run_id": "20261207T155224Z_c3581f83",
+ "started_utc": "2026-12-07T15:52:24Z",
+ "git_base_commit": "bd70f8d (origin/main)",
+ "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "random_seed": 20261207,
+ "agent": "Claude Code (cloud session)",
+ "notes": "Working copy built in a scratch directory and copied into runs/0007/<run_id>/ at the end; data_cache is git-ignored."
+}
