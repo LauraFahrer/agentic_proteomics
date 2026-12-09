@@ -29,6 +29,9 @@ constrains:
   - Report the HIPPIE confidence score for every interaction and clearly indicate the confidence category if possible.
   - Explicitly state limitations arising from the available proteomics and phosphoproteomics data. Do not infer direct physical interactions, cell-line-specific interactions or causal relationships solely from protein abundance or phosphorylation measurements.
   - Clearly distinguish experimentally supported interactions from computational predictions and correlation-based associations.
+  - Do not assume that previous implementations, decisions, configurations or results are relevant to the current task.
+  - Do not search for, use, inspect or derive information from previous runs, experiments, prompts, agent sessions or historical outputs stored in the repository.
+
 
 output:
   - Create a comprehensive scientific report and output all relevant figures, tables and other results.
