@@ -1,0 +1,9 @@
+kinase_gene	partner_gene	score	confidence	partner_diff_sites	kinase_WP_log2FC	kinase_WP_q	experiments	sources
+WNK1	NEDD4L	0.8389	high (>=0.72)	S342(-4.67);S303(-2.32)	0.0589738608091394	0.9332351575033382	affinity chromatography technology,enzymatic study,two hybrid pooling approach	biogrid,intact
+TNK2	NEDD4L	0.7954	high (>=0.72)	S342(-4.67);S303(-2.32)			affinity chromatography technology,imaging technique,pull down	biogrid
+RAF1	NEDD4L	0.7931	high (>=0.72)	S342(-4.67);S303(-2.32)	0.252052385321349	0.488438011565676	affinity chromatography technology	biogrid
+BRAF	NEDD4L	0.7492	high (>=0.72)	S342(-4.67);S303(-2.32)			affinity chromatography technology,enzymatic study	biogrid
+PIK3CA	NEDD4L	0.7492	high (>=0.72)	S342(-4.67);S303(-2.32)			affinity chromatography technology,enzymatic study	biogrid
+MAP3K2	NEDD4L	0.7492	high (>=0.72)	S342(-4.67);S303(-2.32)			affinity chromatography technology,enzymatic study	biogrid
+EGFR	PLCH1	0.7267	high (>=0.72)	S1307(-4.16)	-0.0180792603672443	0.9867332685030716	ubiquitin reconstruction	intact
+EGFR	NEDD4L	0.7267	high (>=0.72)	S342(-4.67);S303(-2.32)	-0.0180792603672443	0.9867332685030716	affinity chromatography technology	biogrid

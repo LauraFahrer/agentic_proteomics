@@ -1,0 +1,124 @@
+{
+ "hippie_rows": 1179347,
+ "hippie_isoform_specific_rows": 70913,
+ "hippie_self_interactions": 5340,
+ "hippie_unique_pairs": 1103566,
+ "hippie_pairs_by_confidence": {
+  "low (<0.63)": 591684,
+  "medium (0.63-0.72)": 289431,
+  "high (>=0.72)": 222451
+ },
+ "proteins_detected_any_cell_line(>=2/3 reps)": 7977,
+ "detected_protein_groups_with_isoform_anchor": 0,
+ "edges_detected_proteome_HC": 101525,
+ "edges_detected_proteome_MC_only": 123065,
+ "edges_detected_proteome_isoform_specific_HC": 18454,
+ "nodes_detected_proteome_with_HC_edge": 7621,
+ "detected_proteins_absent_from_HIPPIE": 13,
+ "cell_line_HC_edges_range": [
+  73282,
+  81464
+ ],
+ "edge_jaccard_within_vs_between_subtype": {
+  "within_mean": 0.8153086960035668,
+  "between_mean": 0.8064727793503881,
+  "perm_p": 0.025994801039792043
+ },
+ "subtype_detection_differential_HC_edges": {
+  "EMT_only": 83,
+  "Metab_only": 162
+ },
+ "hub_degree_threshold_top1pct": 198.0,
+ "n_hubs": 78,
+ "degree_vs_HIPPIE_degree_spearman": 0.9647011235396773,
+ "hubs_with_subtype_degree_difference_q05": 0,
+ "leiden_modularity": 0.4478521420535793,
+ "n_modules_size>=15": 12,
+ "leiden_seed_stability_ARI_median": 0.6499676507263639,
+ "modules_diff_EMT_vs_Metab_q05": 2,
+ "modules_coherent_perm_p<0.05": 11,
+ "edge_coabundance_median": {
+  "HC": 0.14725274725274726,
+  "MC": 0.07252747252747253,
+  "low(<0.63)": 0.05934065934065934,
+  "random pairs": 0.002197802197802198
+ },
+ "edge_coabundance_n": {
+  "HC": 69403,
+  "MC": 77585,
+  "low(<0.63)": 260075,
+  "random pairs": 20000
+ },
+ "edge_coabundance_HC_vs_random_MWU_p": 0.0,
+ "edge_coabundance_HC_vs_MC_MWU_p": 0.0,
+ "WP_sig_mapped_to_network": {
+  "strict(q<0.05,|FC|>1)": {
+   "up_EMT": 4,
+   "up_Metab": 49
+  },
+  "lenient(q<0.10)": {
+   "up_EMT": 13,
+   "up_Metab": 83
+  }
+ },
+ "diffsubnet_up_EMT_HC": {
+  "n_sig_nodes_in_net": 4,
+  "internal_edges": 0,
+  "null_mean": 0.023333333333333334,
+  "perm_p": 1.0,
+  "largest_component": 0
+ },
+ "diffsubnet_up_EMT_HC+MC": {
+  "n_sig_nodes_in_net": 4,
+  "internal_edges": 0,
+  "null_mean": 0.05333333333333334,
+  "perm_p": 1.0,
+  "largest_component": 0
+ },
+ "diffsubnet_up_Metab_HC": {
+  "n_sig_nodes_in_net": 49,
+  "internal_edges": 1,
+  "null_mean": 4.08,
+  "perm_p": 0.9700996677740864,
+  "largest_component": 2
+ },
+ "diffsubnet_up_Metab_HC+MC": {
+  "n_sig_nodes_in_net": 49,
+  "internal_edges": 7,
+  "null_mean": 9.003333333333334,
+  "perm_p": 0.6644518272425249,
+  "largest_component": 3
+ },
+ "diffsubnet_up_EMT_lenient_HC": {
+  "n_sig_nodes_in_net": 13,
+  "internal_edges": 1,
+  "null_mean": 0.26666666666666666,
+  "perm_p": 0.22259136212624583,
+  "largest_component": 2
+ },
+ "diffsubnet_up_EMT_lenient_HC+MC": {
+  "n_sig_nodes_in_net": 13,
+  "internal_edges": 1,
+  "null_mean": 0.5366666666666666,
+  "perm_p": 0.3687707641196013,
+  "largest_component": 2
+ },
+ "diffsubnet_up_Metab_lenient_HC": {
+  "n_sig_nodes_in_net": 83,
+  "internal_edges": 10,
+  "null_mean": 12.97,
+  "perm_p": 0.707641196013289,
+  "largest_component": 5
+ },
+ "diffsubnet_up_Metab_lenient_HC+MC": {
+  "n_sig_nodes_in_net": 83,
+  "internal_edges": 23,
+  "null_mean": 26.763333333333332,
+  "perm_p": 0.6411960132890365,
+  "largest_component": 9
+ },
+ "kinase_partner_HC_edges_partner_diffphospho": 8,
+ "complexes_tested": 348,
+ "complexes_q05_with_HC_support": 18,
+ "isoform_specific_edges_touching_diff_proteins": 211
+}

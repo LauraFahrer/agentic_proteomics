@@ -1,0 +1,136 @@
+{
+ "WP_overlap": {
+  "quantms_valid70": 5388,
+  "published": 5677,
+  "shared_anchor_accessions": 4565
+ },
+ "WP_per_protein_spearman_across_14_lines": {
+  "median": 0.8065934065934066,
+  "frac>0.5": 0.8521358159912377
+ },
+ "log2FC_EMT_vs_Metab_pearson_quantms_vs_published": 0.8595246731353623,
+ "sig_overlap_cell_line_level": {
+  "quantms": 53,
+  "published": 77,
+  "both": 33
+ },
+ "replicate_level_(pseudo-replicated)_sig_q05_fc1": 478,
+ "replicate_level_sig_q05": 1705,
+ "CDK4_YCCEL1_minus_MKN28": {
+  "log2diff": 1.0044380417509444,
+  "t_test_p(n=3 vs 3 injections)": 0.17657352969041704
+ },
+ "CDK6_YCCEL1_minus_MKN28": {
+  "log2diff": 1.891284541367984,
+  "t_test_p(n=3 vs 3 injections)": 0.01938744958016746
+ },
+ "FGFR2_psites_cell_line_means(unfiltered)": {
+  "P21802_S453": {
+   "AZ521": 19.43,
+   "KatoIII": 26.9,
+   "Ocum1": 19.7,
+   "SNU601": 20.12,
+   "eAGS": 18.82
+  },
+  "P21802_T429": {
+   "KatoIII": 23.25
+  },
+  "P21802_T454": {
+   "AZ521": 19.43,
+   "KatoIII": 25.24,
+   "Ocum1": 19.7,
+   "SNU601": 20.12,
+   "eAGS": 18.82
+  },
+  "P21802_Y586": {
+   "KatoIII": 26.34,
+   "N87": 19.49
+  },
+  "P21802_Y656": {
+   "KatoIII": 30.07
+  },
+  "P21802_Y657": {
+   "KatoIII": 27.08
+  }
+ },
+ "CSNK1D_E_psites_cell_line_means(unfiltered)": {
+  "P48730_S356": {
+   "AGS": 24.22,
+   "AZ521": 23.45,
+   "KatoIII": 23.76,
+   "MKN28": 25.74,
+   "N87": 23.99,
+   "NCC24": 23.89,
+   "Ocum1": 23.32,
+   "SNU1750": 22.81,
+   "SNU601": 23.3,
+   "SNU719": 24.01,
+   "TMK1": 24.86,
+   "YCC3": 23.49,
+   "eAGS": 23.36
+  },
+  "P48730_S382": {
+   "AGS": 22.69,
+   "AZ521": 22.3,
+   "KatoIII": 22.15,
+   "MKN28": 25.82,
+   "N87": 23.03,
+   "NCC24": 22.65,
+   "Ocum1": 22.2,
+   "SNU1750": 21.27,
+   "SNU601": 23.51,
+   "SNU719": 22.9,
+   "TMK1": 22.13,
+   "YCC3": 22.85,
+   "YCCEL1": 22.04,
+   "eAGS": 21.54
+  },
+  "P48730_T344": {
+   "NCC24": 23.94,
+   "SNU601": 23.34
+  },
+  "P48730_T347": {
+   "MKN28": 25.02
+  },
+  "P48730_T349": {
+   "MKN28": 25.02
+  },
+  "P48730_T352": {
+   "AGS": 24.22,
+   "AZ521": 23.45,
+   "KatoIII": 23.76,
+   "MKN28": 25.74,
+   "N87": 23.99,
+   "NCC24": 24.13,
+   "Ocum1": 23.32,
+   "SNU1750": 22.81,
+   "SNU601": 23.79,
+   "SNU719": 24.01,
+   "TMK1": 24.86,
+   "YCC3": 23.49,
+   "eAGS": 23.36
+  },
+  "P48730_T355": {
+   "AZ521": 23.12,
+   "TMK1": 24.9
+  },
+  "P49674_S389": {
+   "AZ521": 23.31,
+   "MKN28": 25.45
+  },
+  "P49674_S408": {
+   "AZ521": 24.31,
+   "MKN28": 24.82,
+   "SNU1750": 23.07,
+   "TMK1": 20.93,
+   "YCCEL1": 20.08
+  },
+  "P49674_T407": {
+   "AZ521": 24.31,
+   "MKN28": 24.82,
+   "SNU1750": 23.07,
+   "TMK1": 20.93,
+   "YCCEL1": 20.08
+  }
+ }
+}

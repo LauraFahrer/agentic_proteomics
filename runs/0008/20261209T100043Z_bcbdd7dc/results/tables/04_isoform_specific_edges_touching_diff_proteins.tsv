@@ -1,0 +1,212 @@
+gene_A	gene_B	score	confidence	isoform_accessions	experiments	sources
+TARS3	ALDH3B1	0.8165	high (>=0.72)	A2RTX5-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MIF4GD	ATPAF2	0.7622	high (>=0.72)	A9UHW6-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+TK2	GSTK1	0.8273	high (>=0.72)	O00142-2;Q9Y2Q3-4	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+LGALS8	ITGA6	0.8273	high (>=0.72)	P23229-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+LGALS8	ABCC1	0.7191	medium (0.63-0.72)	P33527-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PHYH	EPHB2	0.7622	high (>=0.72)	P29323-3	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+AGPAT2	H1-3	0.8165	high (>=0.72)	O15120-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+CTDSPL	MBP	0.8948	high (>=0.72)	O15194-2;P02686-2	affinity chromatography technology,anti tag coimmunoprecipitation,two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+P4HA2	PIK3CB	0.7191	medium (0.63-0.72)	O15460-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+CTIF	ATPAF2	0.7622	high (>=0.72)	O43310-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+NCK2	PAK1	0.9916	high (>=0.72)	Q13153-1;Q13153-2	affinity chromatography technology,anti tag coimmunoprecipitation,protein complementation assay,tandem affinity purification,two hybrid,two hybrid array,validated two hybrid	UniProt,biogrid,intact
+AHCYL1	AHCYL2	0.9379	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation,cross-linking study	biogrid,intact
+STX10	COQ8A	0.7622	high (>=0.72)	O60499-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+SYNCRIP	PAK1	0.7622	high (>=0.72)	O60506-4	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+GMDS	NPHP3	0.8165	high (>=0.72)	Q7Z494-7	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+LPXN	PAK1	0.8273	high (>=0.72)	Q13153-2	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+OBSL1	ALDH3B1	0.8284	high (>=0.72)	O75147-1	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+PPP6R2	MYO5B	0.8165	high (>=0.72)	O75170-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+DUSP11	AHCYL2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+NIPSNAP2	CD44	0.7191	medium (0.63-0.72)	P16070-10	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+NIPSNAP2	GABARAPL2	0.889	high (>=0.72)	O75323-1	affinity chromatography technology,anti bait coimmunoprecipitation,anti tag coimmunoprecipitation,proximity-dependent biotin identification,pull down	biogrid,intact
+NIPSNAP2	SQSTM1	0.8585	high (>=0.72)	O75323-1	affinity chromatography technology,anti tag coimmunoprecipitation,proximity-dependent biotin identification	biogrid,intact
+NIPSNAP2	NBR1	0.7873	high (>=0.72)	O75323-1	affinity chromatography technology,proximity-dependent biotin identification	biogrid,intact
+NIPSNAP2	DCP2	0.8165	high (>=0.72)	Q8IU60-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+NIPSNAP2	GABARAPL1	0.8622	high (>=0.72)	O75323-1	affinity chromatography technology,anti tag coimmunoprecipitation,proximity-dependent biotin identification,pull down	biogrid,intact
+NIPSNAP2	MAP1LC3A	0.8573	high (>=0.72)	O75323-2	affinity chromatography technology,anti tag coimmunoprecipitation,proximity-dependent biotin identification	biogrid,intact
+TRIM3	MYO5B	0.8286	high (>=0.72)	Q9ULV0-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+CRCP	AGR2	0.7622	high (>=0.72)	O75575-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+NUP155	ALDH3B1	0.8273	high (>=0.72)	O75694-2	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+DGAT1	ATP2B2	0.8165	high (>=0.72)	Q01814-5	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+SORBS2	ATPAF2	0.8773	high (>=0.72)	O94875-10	two hybrid,two hybrid array,two hybrid bait and prey pooling approach,validated two hybrid	biogrid,intact
+HEXIM1	CDK9	0.9598	high (>=0.72)	P50750-2	affinity chromatography technology,anti bait coimmunoprecipitation,anti tag coimmunoprecipitation,pull down,tandem affinity purification	DIP,MINT,UniProt,biogrid,intact
+HERC2	HSDL2	0.8165	high (>=0.72)	Q6YN16-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+TSPAN15	ADGRE5	0.8273	high (>=0.72)	P48960-2	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+TSPAN15	CLCC1	0.7191	medium (0.63-0.72)	Q96S66-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MBD3	AGR2	0.7622	high (>=0.72)	O95983-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+AGR2	TLE5	0.7622	high (>=0.72)	Q08117-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+AGR2	ASPH	0.7622	high (>=0.72)	Q12797-6	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+AGR2	NRF1	0.7622	high (>=0.72)	Q16656-4	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+AGR2	CYB5R2	0.7622	high (>=0.72)	Q6BCY4-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+AGR2	PHC3	0.7622	high (>=0.72)	Q8NDX5-7	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+AGR2	APOBEC3B	0.7622	high (>=0.72)	Q9UH17-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+AGR2	UBQLN1	0.8596	high (>=0.72)	Q9UMX0-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+HLA-DRB1	ITGA6	0.7191	medium (0.63-0.72)	P23229-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+FGB	PAK1	0.8165	high (>=0.72)	Q13153-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MBP	APP	0.8773	high (>=0.72)	P02686-2	anti bait coimmunoprecipitation,two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+MBP	MAPT	0.7191	medium (0.63-0.72)	P10636-8	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MBP	IDE	0.8165	high (>=0.72)	P02686-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MBP	MAPK1	0.8622	high (>=0.72)	P02686-1	affinity chromatography technology,enzymatic study,protein kinase assay	MINT,biogrid
+MBP	NLN	0.8165	high (>=0.72)	P02686-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MBP	CTDSP1	0.896	high (>=0.72)	P02686-2	affinity chromatography technology,anti tag coimmunoprecipitation,two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+MBP	PLEKHF2	0.7622	high (>=0.72)	P02686-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+GNAI2	MCU	0.8273	high (>=0.72)	P04899-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ICAM1	PAK1	0.8165	high (>=0.72)	Q13153-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+JUN	AHCYL2	0.7191	medium (0.63-0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+VIM	PPFIBP2	0.7191	medium (0.63-0.72)	Q8ND30-3	cross-linking study,proximity labelling technology	biogrid,intact
+CLTA	COQ8A	0.7622	high (>=0.72)	P09496-2	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+HLA-C	ITGA6	0.8273	high (>=0.72)	P23229-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MAPT	MAPRE2	0.7492	high (>=0.72)	P10636-8	anti tag coimmunoprecipitation,proximity labelling technology,proximity-dependent biotin identification	biogrid,intact
+MAPT	TRIM2	0.7492	high (>=0.72)	P10636-8	anti tag coimmunoprecipitation,proximity labelling technology,proximity-dependent biotin identification	biogrid,intact
+HSPD1	GSTK1	0.8165	high (>=0.72)	Q9Y2Q3-4	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+LAMP2	BDH1	0.8165	high (>=0.72)	P13473-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+LAMP2	COQ8A	0.7622	high (>=0.72)	P13473-2	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+LAMP2	STK39	0.8165	high (>=0.72)	P13473-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+HLA-E	ITGA6	0.8273	high (>=0.72)	P23229-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+RAC2	PAK1	0.6563	medium (0.63-0.72)	Q13153-2	pull down	mbinfo
+ATP2A2	DLG3	0.6518	medium (0.63-0.72)	P16615-3	holdup assay	intact
+HOXB9	AHCYL2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+CSNK2A2	CAMSAP2	0.7191	medium (0.63-0.72)	Q08AD1-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+COMT	EPHB2	0.7622	high (>=0.72)	P21964-2;P29323-3	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+FECH	ATPAF2	0.8165	high (>=0.72)	P22830-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ITGA6	CD81	0.8165	high (>=0.72)	P23229-4	affinity chromatography technology,anti bait coimmunoprecipitation	biogrid,intact
+ITGA6	PTCH1	0.8273	high (>=0.72)	P23229-2;Q13635-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ITGA6	PON2	0.8273	high (>=0.72)	P23229-2;Q15165-1	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ITGA6	PPP4R3B	0.7191	medium (0.63-0.72)	Q5MIZ7-5	cross-linking study,proximity labelling technology	biogrid,intact
+ITGA6	CANT1	0.8273	high (>=0.72)	P23229-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ITGA6	PICK1	0.8273	high (>=0.72)	P23229-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+APC	ACADVL	0.8273	high (>=0.72)	P49748-2	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+PIK3R1	PIK3CB	0.9664	high (>=0.72)	P27986-2	affinity chromatography technology,anti tag coimmunoprecipitation,barcode fusion genetics two hybrid,biochemical,imaging technique,proximity ligation assay,pull down,two hybrid,two hybrid array,two hybrid pooling approach,validated two hybrid	DIP,UniProt,biogrid,intact
+GRN	AHCYL2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+EPHB2	EFNB2	0.9209	high (>=0.72)	P29323-2	affinity chromatography technology,anti tag coimmunoprecipitation,pull down	UniProt,biogrid,intact
+EPHB2	TARDBP	0.7622	high (>=0.72)	P29323-3	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+EPHB2	CLN6	0.7622	high (>=0.72)	P29323-3	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+EEF1D	AHCYL2	0.8165	high (>=0.72)	P29692-2;Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ALDH3A1	ALDH3A2	0.8165	high (>=0.72)	P51648-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+YWHAB	CAMSAP2	0.8839	high (>=0.72)	P31946-2	affinity chromatography technology,anti tag coimmunoprecipitation,proximity labelling technology,proximity-dependent biotin identification	UniProt,biogrid,intact
+YWHAB	KIF13B	0.8839	high (>=0.72)	P31946-2	affinity chromatography technology,anti tag coimmunoprecipitation,proximity labelling technology,proximity-dependent biotin identification	biogrid,intact
+ARRB2	AHCYL2	0.8165	high (>=0.72)	P32121-3;Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+NF2	DLG3	0.6518	medium (0.63-0.72)	P35240-1	holdup assay	intact
+PPM1A	HSDL2	0.7191	medium (0.63-0.72)	P35813-1	affinity chromatography technology,anti tag coimmunoprecipitation	MINT,biogrid
+PIK3CB	DOCK5	0.8165	high (>=0.72)	Q9H7D0-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PIP4K2A	AHCYL2	0.8273	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+SOX2	PAK1	0.8165	high (>=0.72)	Q13153-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ACADVL	SURF1	0.8714	high (>=0.72)	P49748-2;Q15526-2	affinity chromatography technology,anti tag coimmunoprecipitation,proximity labelling technology	biogrid,intact
+ACADVL	PDE4DIP	0.8165	high (>=0.72)	P49748-2;Q5VU43-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ACADVL	HIBCH	0.8273	high (>=0.72)	P49748-2;Q6NVY1-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ACADVL	CLASRP	0.8165	high (>=0.72)	P49748-2;Q8N2M8-3	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ACADVL	ECSIT	0.8273	high (>=0.72)	P49748-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ACADVL	DHRS4	0.8937	high (>=0.72)	P49748-2	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+ACADVL	SINHCAF	0.8165	high (>=0.72)	P49748-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ACADVL	NDUFA13	0.8165	high (>=0.72)	P49748-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+CLK3	AHCYL2	0.8165	high (>=0.72)	P49761-1;Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PDLIM4	DLG3	0.6518	medium (0.63-0.72)	P50479-1;P50479-2	holdup assay	intact
+RAB7A	MCU	0.7191	medium (0.63-0.72)	Q8NE86-3	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+KIF11	ACSL5	0.7191	medium (0.63-0.72)	Q9ULC5-4	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+RAB25	MYO5B	0.8596	high (>=0.72)	Q9ULV0-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+CDC42	PAK1	0.9983	high (>=0.72)	P60953-2	affinity chromatography technology,anti tag coimmunoprecipitation,fluorescent resonance energy transfer,imaging technique,proximity labelling technology,pull down,tandem affinity purification,two hybrid,two hybrid pooling approach,x-ray crystallography	DIP,MINT,biogrid,intact,mbinfo
+HNRNPK	DLG3	0.6518	medium (0.63-0.72)	P61978-2	holdup assay	intact
+RAB11A	MYO5B	0.9623	high (>=0.72)	Q9ULV0-2	affinity chromatography technology,proximity labelling technology,two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+RAC1	PAK1	0.9976	high (>=0.72)	P63000-1;Q13153-1	affinity chromatography technology,anti tag coimmunoprecipitation,fluorescent resonance energy transfer,proximity labelling technology,pull down,two hybrid,two hybrid pooling approach	DIP,HPIDb,InnateDB,MINT,UniProt,biogrid,intact
+DYNLL1	PAK1	0.8979	high (>=0.72)	Q13153-1	affinity chromatography technology,enzymatic study,pull down,two hybrid,two hybrid array,two hybrid pooling approach,validated two hybrid	DIP,biogrid,intact
+RBM6	MAPRE2	0.8596	high (>=0.72)	P78332-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+PIP4K2B	AHCYL2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+FOXK1	AHCYL2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+HNRNPU	ARFGEF1	0.7191	medium (0.63-0.72)	Q00839-2	cross-linking study,proximity labelling technology	biogrid,intact
+FOXK2	AHCYL2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AMPD2	EPS8	0.8165	high (>=0.72)	Q01433-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+BDH1	GLMP	0.8165	high (>=0.72)	Q8WWB7-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+BDH1	ERGIC3	0.8273	high (>=0.72)	Q9Y282-3	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+EIF4G1	ATPAF2	0.7622	high (>=0.72)	Q04637-9	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+REL	ATPAF2	0.8773	high (>=0.72)	Q04864-2	two hybrid,two hybrid array,two hybrid bait and prey pooling approach,validated two hybrid	biogrid,intact
+CAMSAP2	MARK2	0.7191	medium (0.63-0.72)	Q08AD1-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+CAMSAP2	PCIF1	0.7191	medium (0.63-0.72)	Q08AD1-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ASPH	GPX8	0.7622	high (>=0.72)	Q12797-6	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+EPS8	BAIAP2	0.9664	high (>=0.72)	Q9UQB8-2;Q9UQB8-4;Q9UQB8-6	affinity chromatography technology,anti bait coimmunoprecipitation,anti tag coimmunoprecipitation,cosedimentation in solution,fluorescent resonance energy transfer,molecular sieving,pull down,two hybrid,two hybrid array,two hybrid pooling approach,validated two hybrid	DIP,MINT,biogrid,intact
+DLG1	DLG3	0.9625	high (>=0.72)	Q12959-5	affinity chromatography technology,anti tag coimmunoprecipitation,cross-linking study	biogrid,intact
+DLG1	KIF13B	0.7451	high (>=0.72)	Q12959-2	affinity chromatography technology,anti bait coimmunoprecipitation,pull down	biogrid,intact
+BNIP2	MYO5B	0.8596	high (>=0.72)	Q9ULV0-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+ECH1	MCCC2	0.8284	high (>=0.72)	Q9HCC0-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PAK1	GRB10	0.7622	high (>=0.72)	Q13322-4	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+PAK1	ARHGEF7	0.9922	high (>=0.72)	Q13153-2;Q14155-1;Q14155-4	affinity chromatography technology,anti bait coimmunoprecipitation,anti tag coimmunoprecipitation,biochemical,bioluminescence resonance energy transfer,classical fluorescence spectroscopy,cross-linking study,fluorescent resonance energy transfer,luminescence based mammalian interactome mapping,nucle	MINT,UniProt,biogrid,intact
+PAK1	LASP1	0.7622	high (>=0.72)	Q14847-2	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+PAK1	PCBP1	0.7866	high (>=0.72)	Q13153-1	anti bait coimmunoprecipitation,anti tag coimmunoprecipitation,protein kinase assay,pull down,two hybrid	DIP
+PAK1	SETX	0.8165	high (>=0.72)	Q13153-2;Q7Z333-4	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PAK1	ZNF444	0.7622	high (>=0.72)	Q8N0Y2-2	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+PAK1	PNKD	0.7622	high (>=0.72)	Q8N490-3	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+PAK1	RFFL	0.7622	high (>=0.72)	Q8WZ73-3	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+PAK1	FSD1	0.8165	high (>=0.72)	Q13153-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PAK1	BKGD	0.7622	high (>=0.72)	Q9H0W9-3	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+PAK1	TTC12	0.7622	high (>=0.72)	Q9H892-2	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+PAK1	FBXO28	0.8703	high (>=0.72)	Q13153-2	affinity chromatography technology,anti tag coimmunoprecipitation,tandem affinity purification	biogrid,intact
+MYO9B	ARFGEF1	0.7476	high (>=0.72)	Q13459-2	anti bait coimmunoprecipitation,pull down	UniProt
+ITPK1	CREBBP	0.6812	medium (0.63-0.72)	Q13572-1	acetylase assay	DIP
+ITPK1	SIRT1	0.6812	medium (0.63-0.72)	Q13572-1	deacetylase assay	DIP
+TP53BP2	ATPAF2	0.7622	high (>=0.72)	Q13625-3	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+CDK13	PLS1	0.8165	high (>=0.72)	Q14004-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+TRIM29	DLG3	0.6518	medium (0.63-0.72)	Q14134-2	holdup assay	intact
+ARHGEF7	DLG3	0.6518	medium (0.63-0.72)	Q14155-1	holdup assay	intact
+DHX8	AHCYL2	0.8273	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PLS1	PDIA6	0.8937	high (>=0.72)	Q15084-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PLS1	MTMR14	0.7191	medium (0.63-0.72)	Q8NCE2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PLS1	DDRGK1	0.8273	high (>=0.72)	Q96HY6-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+EIF4H	DLG3	0.7622	high (>=0.72)	Q15056-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+MAPRE2	PAXIP1	0.8773	high (>=0.72)	Q6ZW49-2	affinity chromatography technology,two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+MAPRE2	DNAAF2	0.8273	high (>=0.72)	Q9NVR5-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MAPRE2	ARHGAP26	0.7191	medium (0.63-0.72)	Q9UNA1-1	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MAPRE2	MAPRE3	0.9663	high (>=0.72)	Q15555-1;Q9UPY8-1	affinity chromatography technology,anti tag coimmunoprecipitation,mammalian protein protein interaction trap,protein complementation assay,proximity labelling technology,two hybrid,two hybrid array,two hybrid pooling approach,validated two hybrid	UniProt,biogrid,intact
+TCEA2	ARMC10	0.7622	high (>=0.72)	Q8N2F6-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+TEAD4	DLG3	0.8273	high (>=0.72)	Q92796-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+RAB11B	MYO5B	0.8596	high (>=0.72)	Q9ULV0-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+COBLL1	DLG3	0.7191	medium (0.63-0.72)	Q53SF7-4	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PLEKHG4	COQ8A	0.7622	high (>=0.72)	Q58EX7-2	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+DCAF8	GSTK1	0.7191	medium (0.63-0.72)	Q9Y2Q3-4	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+PPP2R2D	GSTK1	0.8165	high (>=0.72)	Q9Y2Q3-4	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ATG16L1	EFHD2	0.8165	high (>=0.72)	Q676U5-1	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MSL1	AHCYL2	0.8273	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+OGFOD2	COQ8A	0.7622	high (>=0.72)	Q6N063-2	two hybrid array,two hybrid pooling approach,validated two hybrid	intact
+ARMC6	MCU	0.8165	high (>=0.72)	Q6NXE6-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AGTRAP	COQ8A	0.8891	high (>=0.72)	Q6RW13-2	two hybrid,two hybrid array,two hybrid bait and prey pooling approach,validated two hybrid	biogrid,intact
+AGTRAP	GPX8	0.7622	high (>=0.72)	Q6RW13-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+DHRS11	DLG3	0.7622	high (>=0.72)	Q6UWP2-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+HSDL2	MIPEP	0.8165	high (>=0.72)	Q6YN16-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+HSDL2	NIPSNAP3A	0.8596	high (>=0.72)	Q6YN16-2	affinity chromatography technology,anti tag coimmunoprecipitation,biochemical	biogrid,intact
+KIF21A	ARFGEF1	0.8466	high (>=0.72)	Q7Z4S6-2	anti bait coimmunoprecipitation,anti tag coimmunoprecipitation,confocal microscopy,molecular sieving	DIP,UniProt
+RBM23	AHCYL2	0.8273	high (>=0.72)	Q86U06-2;Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+CEP57	ATPAF2	0.7622	high (>=0.72)	Q86XR8-3	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+ZNF444	AHCYL2	0.8273	high (>=0.72)	Q8N0Y2-2;Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+ARMC10	SMARCD1	0.7622	high (>=0.72)	Q8N2F6-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+PLCD3	AHCYL2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+CBR4	SEPTIN3	0.8284	high (>=0.72)	Q9UH03-2	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+ATPAF2	PKP4	0.888	high (>=0.72)	Q99569-2	two hybrid,two hybrid array,two hybrid bait and prey pooling approach,validated two hybrid	biogrid,intact
+ATPAF2	DLGAP4	0.7622	high (>=0.72)	Q9Y2H0-1	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+ATPAF2	LRRFIP2	0.888	high (>=0.72)	Q9Y608-2	two hybrid,two hybrid array,two hybrid bait and prey pooling approach,validated two hybrid	biogrid,intact
+BANP	AHCYL2	0.8165	high (>=0.72)	Q8N9N5-2;Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+LSM14A	DLG3	0.6518	medium (0.63-0.72)	Q8ND56-2	holdup assay	intact
+MCU	MICU1	0.8401	high (>=0.72)	Q8NE86-1;Q9BPX6-1	affinity chromatography technology,anti tag coimmunoprecipitation,fluorescence microscopy	DIP,UniProt,biogrid,intact
+MCU	EDEM2	0.8165	high (>=0.72)	Q9BV94-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MCU	VAPA	0.7191	medium (0.63-0.72)	Q8NE86-3	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MCU	GOLT1B	0.7191	medium (0.63-0.72)	Q8NE86-3	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+COQ8A	REEP6	0.8891	high (>=0.72)	Q96HR9-2	two hybrid,two hybrid array,two hybrid bait and prey pooling approach,validated two hybrid	biogrid,intact
+PIP4K2C	AHCYL2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+RB1CC1	DLG3	0.7191	medium (0.63-0.72)	Q8TDY2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+GPX8	LNPEP	0.7622	high (>=0.72)	Q9UIQ6-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+PALLD	DLG3	0.6518	medium (0.63-0.72)	Q8WX93-1	holdup assay	intact
+DLG3	ZFP91	0.7191	medium (0.63-0.72)	Q96JP5-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+DLG3	RACGAP1	0.7191	medium (0.63-0.72)	Q92796-3	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+DLG3	PDLIM7	0.6518	medium (0.63-0.72)	Q9NR12-1	holdup assay	intact
+DLG3	NDE1	0.6518	medium (0.63-0.72)	Q9NXR1-2	holdup assay	intact
+DLG3	CNPY2	0.8165	high (>=0.72)	Q92796-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AHCYL2	HEXIM2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AHCYL2	PIP5K1A	0.8165	high (>=0.72)	Q96HN2-2;Q99755-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AHCYL2	PDCD2L	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AHCYL2	WDR33	0.7191	medium (0.63-0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AHCYL2	ZNHIT6	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AHCYL2	ABCF2	0.8165	high (>=0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+AHCYL2	FBXW11	0.8273	high (>=0.72)	Q96HN2-2;Q9UKB1-2	affinity chromatography technology,anti tag coimmunoprecipitation	UniProt,biogrid,intact
+AHCYL2	CAB39	0.7191	medium (0.63-0.72)	Q96HN2-2	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+COG3	TRIM2	0.7622	high (>=0.72)	Q96JB2-2	two hybrid,two hybrid array,validated two hybrid	biogrid,intact
+UBAC1	TRIM2	0.8714	high (>=0.72)	Q9BSL1-1;Q9BSL1-2	two hybrid,two hybrid array,validated two hybrid	MINT,biogrid,intact
+LIMA1	GSTK1	0.8165	high (>=0.72)	Q9UHB6-4;Q9Y2Q3-4	affinity chromatography technology,anti tag coimmunoprecipitation	biogrid,intact
+MYO5B	AMOTL2	0.8596	high (>=0.72)	Q9ULV0-2;Q9Y2J4-4	two hybrid,two hybrid array,validated two hybrid	biogrid,intact

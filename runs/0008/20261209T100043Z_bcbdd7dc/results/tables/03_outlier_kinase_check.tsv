@@ -1,0 +1,13 @@
+dataset	feature	claimed_outlier_cell_line	z_score_in_that_line	rank_of_line_(1=highest)	note
+WP	ERBB2	N87	3.2510448537113597	1.0	
+WP	CDK12	N87	3.0387093897284703	1.0	
+WP(unfiltered)	FGFR2	KatoIII	1.7572428767482717	1.0	removed by valid>=70% filter; detected in 5/14 lines; z among detecting lines
+WP	CDK4	YCCEL1	-0.3197922078981138	10.0	
+WP	CDK6	YCCEL1	0.7024055539235364	5.0	
+WP	CSNK1D	MKN28	1.2414928998456132	1.0	
+WP	CSNK1E	MKN28	1.3380787038563002	1.0	
+PP	CSNK1D_S384	MKN28			not in valid>=70% matrix; 0 site(s) detected in any run
+PP	CSNK1E_S389	MKN28			not in valid>=70% matrix; 1 site(s) detected in any run
+PP	P04626_T1060 (ERBB2)	N87	3.1211314930984657	1.0	6 sites
+PP	Q9NYV4_S385 (CDK12)	N87	3.0201748974270743	1.0	23 sites
+PP	FGFR2	KatoIII			not in valid>=70% matrix; 6 site(s) detected in any run

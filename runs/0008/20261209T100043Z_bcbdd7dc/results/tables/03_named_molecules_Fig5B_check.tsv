@@ -1,0 +1,28 @@
+claim	gene	feature	log2FC_EMT_vs_Metab	p	q	note	direction_consistent	significant_q05
+protein_up_EMT	AAMP	Q13685	0.8087529804201594	0.004200456492719845	0.12102705659237713		yes	False
+protein_up_EMT	CCN1	not quantified (valid>=70%)					NA	False
+protein_up_EMT	LGALS1	P09382	2.9226220550767934	0.006618303942183935	0.14545071905125048		yes	False
+protein_up_EMT	TGFBI	not quantified (valid>=70%)					NA	False
+protein_up_EMT	STK3	Q13188	1.3055769574192944	0.036357607545284575	0.2714404050975503		yes	False
+protein_up_EMT	STK4	Q13043	0.410558350448337	0.22885211699187175	0.5386816583191332		yes	False
+protein_up_EMT	PHLDB2	not quantified (valid>=70%)					NA	False
+phospho_up_EMT	TGFB1I1	no phosphosite quantified					NA	False
+phospho_up_EMT	CTNNB1	P35222_S191	2.27457980112921	0.05924601098657217	0.38443694398186823	3 sites; 0 sig in claimed direction	yes	False
+phospho_up_EMT	YAP1	P46937_S289	2.2618319665469713	0.01830021628334886	0.25627632928044386	11 sites; 0 sig in claimed direction	yes	False
+phospho_up_EMT	ABL2	P42684_S620	2.7974145755216497	6.529890201308782e-05	0.05135251272922031	5 sites; 0 sig in claimed direction	yes	False
+phospho_up_EMT	APC	P25054_S780	1.1508605199822277	0.2380568413276779	0.6345331455269083	4 sites; 0 sig in claimed direction	yes	False
+phospho_up_EMT	PHLDB2	no phosphosite quantified					NA	False
+protein_up_Metab	GLUL	P15104	-0.837963480746243	0.2607052389531543	0.5654367621999702		yes	False
+protein_up_Metab	ALAD	P13716	-1.2246124420334397	0.01392818348134235	0.19341508401410457		yes	False
+protein_up_Metab	ACAA1	P09110	-1.7427160763394554	0.0006721714174781799	0.05333304271428709		yes	False
+protein_up_Metab	ACAA2	P42765	-2.74241693370114	0.06965237528740086	0.3475322583649894		yes	False
+protein_up_Metab	GCLC	P48506	-1.441676480225695	0.026946335019463245	0.24524806264335808		yes	False
+protein_up_Metab	AK3	Q9UIJ7	-1.1038666326853956	0.0021038683645124468	0.10121109596422377		yes	False
+protein_up_Metab	ALDH3A1	P30838	-6.869877753897171	6.300158353599443e-05	0.019676144676735584		yes	True
+protein_up_Metab	ACSL5	Q9ULC5	-3.7575593379975025	2.210327921062236e-05	0.01701320976954761		yes	True
+protein_up_Metab	AKR1A1	P14550	-0.5154337334208989	0.19670347757829376	0.513080628811475		yes	False
+phospho_up_Metab	G6PD	no phosphosite quantified					NA	False
+phospho_up_Metab	GSTA2	no phosphosite quantified					NA	False
+phospho_up_Metab	ALDH3A1	no phosphosite quantified					NA	False
+phospho_up_Metab	ACSL5	no phosphosite quantified					NA	False
+phospho_up_Metab	AKR1A1	no phosphosite quantified					NA	False
