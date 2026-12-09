@@ -1,0 +1,39 @@
+{
+ "WP_prior": {
+  "d0": 3.1023465632786786,
+  "s0^2": 0.2810243871116325
+ },
+ "PP_prior": {
+  "d0": 3.523969733099577,
+  "s0^2": 0.8099727220247542
+ },
+ "n_WP_tested": 5388,
+ "n_WP_sig_q05_fc1": {
+  "up_EMT": 4,
+  "up_Metab": 53
+ },
+ "n_PP_tested": 6677,
+ "n_PP_sig_q05_fc1": {
+  "up_EMT": 0,
+  "up_Metab": 4
+ },
+ "n_PP_protein_adjusted_sig_q05_fc1": 3,
+ "gsea_q025_counts": {
+  "PP(max|t| site per protein)|GO_BP|up_EMT": 79,
+  "PP(max|t| site per protein)|GO_BP|up_Metab": 101,
+  "PP(max|t| site per protein)|Reactome|up_EMT": 27,
+  "PP(max|t| site per protein)|Reactome|up_Metab": 3,
+  "WP|GO_BP|up_EMT": 403,
+  "WP|GO_BP|up_Metab": 549,
+  "WP|Reactome|up_EMT": 222,
+  "WP|Reactome|up_Metab": 57
+ },
+ "named_molecules": {
+  "phospho_up_EMT": "4/6 consistent, 0 sig",
+  "phospho_up_Metab": "0/5 consistent, 0 sig",
+  "protein_up_EMT": "4/7 consistent, 0 sig",
+  "protein_up_Metab": "9/9 consistent, 2 sig"
+ },
+ "n_kinases_WP_valid70": 233,
+ "n_outlier_kinases_WP": 141
+}

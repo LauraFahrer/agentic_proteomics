@@ -1,0 +1,44 @@
+{
+ "WP_quantms": {
+  "purity_vs_published_integrative": 0.9285714285714286,
+  "crosstab": {
+   "EMT": {
+    "1": 2,
+    "2": 4,
+    "3": 1
+   },
+   "Metabolism": {
+    "1": 0,
+    "2": 0,
+    "3": 7
+   }
+  }
+ },
+ "WP_published": {
+  "purity_vs_published_integrative": 0.9285714285714286,
+  "crosstab": {
+   "EMT": {
+    "1": 1,
+    "2": 1,
+    "3": 5
+   },
+   "Metabolism": {
+    "1": 0,
+    "2": 7,
+    "3": 0
+   }
+  }
+ },
+ "PP_quantms": {
+  "ARI_vs_published": 0.2814070351758794
+ },
+ "PP_published": {
+  "ARI_vs_published": 0.1390728476821192
+ },
+ "integrative_quantms": {
+  "ARI_vs_published": 0.2814070351758794
+ },
+ "integrative_published_inputs": {
+  "ARI_vs_published": 0.47297297297297297
+ }
+}

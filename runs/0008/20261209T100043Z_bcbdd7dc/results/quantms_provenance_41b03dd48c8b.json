@@ -1,0 +1,72 @@
+{
+  "committed_at": 1790566557,
+  "dataset_ref": "PXD048538/41b03dd48c8b",
+  "files": [
+    {
+      "path": "PXD048538.dataset.parquet",
+      "sha256": "21ee4a3200651fbe2860ac802e0035848eade6eff8dc48026b56ca92ff7225f1",
+      "size": 6324
+    },
+    {
+      "path": "PXD048538.feature.parquet",
+      "sha256": "ad1ab6ed31d09e6cd6e42614f43547f813f94f1889643e2da2dd90f24365885e",
+      "size": 37999477
+    },
+    {
+      "path": "PXD048538.h5mu",
+      "sha256": "605fcd52ea7bcc8053158498299ed925ff89a2916711ced5aff50e72076026b0",
+      "size": 10015944
+    },
+    {
+      "path": "PXD048538.ontology.parquet",
+      "sha256": "ec3e440c613bce9eed1fd25e70edc8c14de9ed61fe93cc7e582d7c72c4cb56c7",
+      "size": 6847
+    },
+    {
+      "path": "PXD048538.pg.parquet",
+      "sha256": "92a9a01d9998584557c458d100e18faed0d96247c7b7e592bfb37194cb66ce5c",
+      "size": 3823984
+    },
+    {
+      "path": "PXD048538.provenance.parquet",
+      "sha256": "acfec1d7635a0eee9857357ca3e363feb6c5a519d8c39d90204cc15c50b587b1",
+      "size": 5615
+    },
+    {
+      "path": "PXD048538.run.parquet",
+      "sha256": "9a8941fefec87bb7b46e57769992c8e474c9b293177b7a75e805ddd71e78a188",
+      "size": 10611
+    },
+    {
+      "path": "PXD048538.sample.parquet",
+      "sha256": "bfa0f2a47f014f5a8fbc96eb871c99bad363fa7a52f6a7c8178ac93a13b75069",
+      "size": 7069
+    },
+    {
+      "path": "PXD048538.sdrf.tsv",
+      "sha256": "8718958708f596be2ff6b45673c72eb4329d65652b4b39b8c754687835c47b75",
+      "size": 36808
+    },
+    {
+      "path": "PXD048538_msstats_in.csv.gz",
+      "sha256": "0bf323da93285c090f1f4af5ba91b736b0c6e890bbe7e12b64e56b5665cf44ad",
+      "size": 5472731
+    }
+  ],
+  "output_digest": "41b03dd48c8b2b6f8d41fef0664dcb3c64962b0a079332cdb232dcac3a05a71a",
+  "publisher": "ypriverol",
+  "recipe": "quantmsdiann-2.5.1-enterprise-qpx1.1.4-rerun-20260925",
+  "source": "PXD048538",
+  "stats": {
+    "features": 480976,
+    "instrument": "NT=Q Exactive HF;AC=MS:1002523",
+    "organism": "Homo sapiens",
+    "peptides": 15551,
+    "proteins": 4609,
+    "psms": 0,
+    "runs": 42,
+    "samples": 42,
+    "title": "PXD048538"
+  },
+  "total_size": 57385410
+}

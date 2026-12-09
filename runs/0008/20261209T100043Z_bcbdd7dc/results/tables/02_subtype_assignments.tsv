@@ -1,0 +1,15 @@
+	WP_quantms	WP_published	PP_quantms	PP_published	published_integrative	integrative_quantms	integrative_published_inputs
+AGS	2	3	1	2	EMT	Metabolism	EMT
+eAGS	2	3	2	1	EMT	EMT	EMT
+AZ521	1	3	2	1	EMT	EMT	EMT
+MKN28	2	3	1	2	EMT	Metabolism	EMT
+N87	2	2	1	2	EMT	Metabolism	Metabolism
+SNU1750	1	3	2	1	EMT	EMT	EMT
+TMK1	3	1	2	2	EMT	EMT	Metabolism
+KatoIII	3	2	1	2	Metabolism	Metabolism	Metabolism
+NCC24	3	2	1	2	Metabolism	Metabolism	Metabolism
+Ocum1	3	2	1	2	Metabolism	Metabolism	Metabolism
+SNU601	3	2	1	2	Metabolism	Metabolism	Metabolism
+SNU719	3	2	1	2	Metabolism	Metabolism	Metabolism
+YCC3	3	2	1	2	Metabolism	Metabolism	Metabolism
+YCCEL1	3	2	1	2	Metabolism	Metabolism	Metabolism
